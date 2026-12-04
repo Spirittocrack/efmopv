@@ -1,0 +1,8 @@
+{
+ "_review": "machine",
+ "ad39e69e82": "Mit der Transaktions-ID lassen sich Block und Gebühr im Explorer nachschlagen. Betrag und Adressen bleiben dort privat. Will der Empfänger nur die Aufnahme in einen Block prüfen, gib ihm zuerst die ID.",
+ "d029f87e3d": "Beispiel",
+ "f293f00917": "Bitte den Empfänger, den vollständigen Text gnrpay1… in seiner Wallet zu prüfen. Das Ergebnis zeigt den Block, die Bestätigungen und ob diese Wallet die Zahlung erhalten hat. Ein gültiger Nachweis für einen anderen Empfänger würde den fehlenden Eingang erklären.",
+ "21523d93c8": "Was bedeutet ein ausstehender Nachweis?",
+ "6245764d7b": "Die Überweisung wurde noch in keinen Block aufgenommen. Prüfe den Status erneut, bevor du eine weitere Zahlung erwägst."
+}

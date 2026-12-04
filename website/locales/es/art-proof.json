@@ -1,0 +1,8 @@
+{
+ "_review": "machine",
+ "ad39e69e82": "El identificador de la transacción permite consultar el bloque y la comisión en el explorador. El importe y las direcciones siguen siendo privados. Si el destinatario solo necesita comprobar que la transferencia está en un bloque, empieza por el identificador.",
+ "d029f87e3d": "Ejemplo",
+ "f293f00917": "Pide al destinatario que verifique el texto gnrpay1… completo en su cartera. El resultado muestra el bloque, las confirmaciones y si esa cartera recibió el pago. Una prueba válida para otro destinatario explicaría la ausencia del ingreso.",
+ "21523d93c8": "¿Qué significa que la prueba esté pendiente?",
+ "6245764d7b": "La transferencia aún no figura en ningún bloque. Vuelve a comprobar su estado antes de plantearte otro pago."
+}

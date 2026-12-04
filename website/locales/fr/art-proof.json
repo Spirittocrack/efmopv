@@ -1,0 +1,8 @@
+{
+ "_review": "machine",
+ "ad39e69e82": "L’identifiant de transaction permet de retrouver le bloc et les frais dans l’explorateur. Le montant et les adresses y restent privés. Si le destinataire souhaite seulement vérifier l’inclusion dans un bloc, commencez par l’identifiant.",
+ "d029f87e3d": "Exemple",
+ "f293f00917": "Demandez au destinataire de vérifier le texte gnrpay1… complet dans son portefeuille. Le résultat indique le bloc, les confirmations et si ce portefeuille a reçu le paiement. Une preuve valide destinée à un autre bénéficiaire expliquerait l’absence de dépôt.",
+ "21523d93c8": "Que signifie une preuve en attente ?",
+ "6245764d7b": "Le virement n’apparaît encore dans aucun bloc. Vérifiez à nouveau son état avant d’envisager un autre paiement."
+}

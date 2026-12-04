@@ -1,0 +1,16 @@
+{
+ "_review": "machine",
+ "ae06e11309": "Explorateur Genoryn Krypton : blocs, émission et hashrate de GNR",
+ "69fea69648": "Explorateur en direct",
+ "81e952d2ec": "Tout ce qui est public se trouve ici. Les montants, expéditeurs et destinataires des transferts sont protégés et n'apparaissent que sous forme d'engagements et de nullifiers.",
+ "a1659fcc05": "Recherchez par hauteur, hash de bloc, identifiant de transaction, nullifier, adresse ou preuve de paiement",
+ "bfe2eca401": "Hauteur",
+ "5e9e11f65d": "GNR émis",
+ "7a102d4dfb": "Transactions en attente",
+ "b00c455984": "GNR émis au fil du temps",
+ "b5aca1f195": "<0>Comment le travail est mesuré.</0> La chaîne ne sait pas combien de personnes ou d'ordinateurs minent : une adresse de paiement peut représenter de nombreuses machines, et une personne peut en utiliser plusieurs. Ce qu'elle connaît, c'est le travail. Le taux de hachage est mesuré à partir des parts que chaque bloc crédite (environ 32 par bloc), et la difficulté est la quantité de travail que demande un bloc ; ensemble, ils montrent combien de travail protège le réseau.",
+ "1518c4e036": "Explorateur de blocs Genoryn Krypton : blocs, transactions, émission, hashrate et mineurs en direct. Les transferts protégés ne révèlent ni montants ni adresses.",
+ "bce4aec647": "Explorateur Genoryn Krypton : blocs et statistiques du réseau en direct",
+ "bd170ce6b8": "Blocs, transactions, émission et hashrate de Genoryn Krypton en direct. Les transferts protégés ne révèlent ni montants ni adresses.",
+ "6973f8ac23": "Bloc, hash, transaction, adresse (gnr1… / gnrs1…) ou preuve de paiement"
+}

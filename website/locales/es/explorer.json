@@ -1,0 +1,16 @@
+{
+ "_review": "machine",
+ "ae06e11309": "Explorador de Genoryn Krypton: bloques, emisión y hashrate de GNR",
+ "69fea69648": "Explorador en directo",
+ "81e952d2ec": "Aquí está todo lo público. Los importes, remitentes y destinatarios de las transferencias están protegidos y solo aparecen como compromisos y anuladores.",
+ "a1659fcc05": "Busca por altura, hash de bloque, identificador de transacción, anulador, dirección o prueba de pago",
+ "bfe2eca401": "Altura",
+ "5e9e11f65d": "GNR emitidos",
+ "7a102d4dfb": "Transacciones pendientes",
+ "b00c455984": "GNR emitidos a lo largo del tiempo",
+ "b5aca1f195": "<0>Cómo se mide el trabajo.</0> La cadena no sabe cuántas personas u ordenadores minan: una dirección de pago puede representar muchas máquinas, y una persona puede usar varias. Lo que sí conoce es el trabajo. El hashrate se mide a partir de las participaciones que acredita cada bloque (unas 32 por bloque), y la dificultad es cuánto trabajo cuesta un bloque; juntos muestran cuánto trabajo protege la red.",
+ "1518c4e036": "Explorador de bloques de Genoryn Krypton: bloques, transacciones, emisión, hashrate y mineros en directo. Las transferencias protegidas no revelan importes ni direcciones.",
+ "bce4aec647": "Explorador de Genoryn Krypton: bloques y estadísticas de la red en directo",
+ "bd170ce6b8": "Bloques, transacciones, emisión y hashrate de Genoryn Krypton en directo. Las transferencias protegidas no revelan importes ni direcciones.",
+ "6973f8ac23": "Bloque, hash, transacción, dirección (gnr1… / gnrs1…) o prueba de pago"
+}

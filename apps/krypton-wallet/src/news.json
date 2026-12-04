@@ -1,0 +1,1129 @@
+{
+ "releases": [
+  {
+   "version": "1.0.86",
+   "date": "2026-12-18",
+   "title": "Exchange in one window",
+   "tags": [
+    "Wallet",
+    "Android"
+   ],
+   "items": [
+    {
+     "tag": "Changed",
+     "text": "Exchange shows both balances and one order book. Use Settings to mute exchange sounds."
+    },
+    {
+     "tag": "Added",
+     "text": "Quick Swap shows offers. Open wallet lets you continue on Windows."
+    },
+    {
+     "tag": "Changed",
+     "text": "On Android, find offer review and balance preview in Settings."
+    }
+   ]
+  },
+  {
+   "version": "1.0.85",
+   "date": "2026-12-18",
+   "title": "Desktop wallet unlock fix",
+   "tags": [
+    "Wallet"
+   ],
+   "items": [
+    {
+     "tag": "Fixed",
+     "text": "The desktop wallet now shows the unlock screen when version 1.0.84 would leave a blank window below the toolbar."
+    },
+    {
+     "tag": "Documentation",
+     "text": "Close the wallet and install 1.0.85 over the existing version. Keep your wallet data. This update does not require your recovery phrase."
+    }
+   ]
+  },
+  {
+   "version": "1.0.84",
+   "date": "2026-12-18",
+   "title": "Exchange and balance preview",
+   "tags": [
+    "Wallet",
+    "Exchange",
+    "Android",
+    "Extension",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "Added",
+     "text": "The Exchange terminal shows a GNR/BTC chart, recent orders and completed swaps."
+    },
+    {
+     "tag": "Added",
+     "text": "Open an offer from the website and review the amounts and fees in the desktop wallet before confirming."
+    },
+    {
+     "tag": "Security",
+     "text": "Balance preview is optional on desktop, Android and Chrome. Check all ten characters of the code in your own browser before sharing."
+    },
+    {
+     "tag": "Changed",
+     "text": "On Windows, mining can resume after a restart when you unlock the same payout wallet. You can turn this off in Mining."
+    }
+   ]
+  },
+  {
+   "version": "1.0.83",
+   "date": "2026-12-18",
+   "title": "Quick Swap and wallet guides",
+   "tags": [
+    "Wallet",
+    "Exchange",
+    "Android",
+    "Extension",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "Fixed",
+     "text": "Quick Swap counts eligible GNR from ended sell offers. Active reservations and ordinary transfers keep their existing rules."
+    },
+    {
+     "tag": "Fixed",
+     "text": "After a payment is accepted, the wallet clears the recipient address. Saved contacts and payment history stay available."
+    },
+    {
+     "tag": "Added",
+     "text": "Exchange and Swap show the GNR market price. Android and Chrome show the price without enabling trading."
+    },
+    {
+     "tag": "Changed",
+     "text": "Android can prompt for biometrics on opening. Desktop puts mining controls first and adds wallet guides."
+    }
+   ]
+  },
+  {
+   "version": "1.0.82",
+   "date": "2026-12-17",
+   "title": "Cryptographic agility and extension privacy",
+   "tags": [
+    "Wallet",
+    "Extension",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "Added",
+     "text": "An offline tool lists 19 uses of cryptography. Mainnet rules, mining and access to existing wallets stay the same."
+    },
+    {
+     "tag": "Security",
+     "text": "Extension diagnostics omit request paths, server addresses, storage keys and error messages."
+    },
+    {
+     "tag": "Documentation",
+     "text": "On Windows and Linux, use the verified updater. Install the Android APK over the existing app. Keep the same browser profile and extension ID."
+    },
+    {
+     "tag": "Performance",
+     "text": "In eight local Devnet comparisons, median times rose about 5% for proof generation and 6% for compact verification. Background load varied."
+    }
+   ]
+  },
+  {
+   "version": "1.0.81",
+   "date": "2026-12-16",
+   "title": "Market depth and capitalization",
+   "tags": [
+    "Wallet",
+    "Exchange",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "Changed",
+     "text": "The highest bid and the lowest ask come first. Totals cover all online offers before fees."
+    },
+    {
+     "tag": "Added",
+     "text": "Compare the value of issued GNR, the BTC offered by buyers and the prices sellers ask."
+    }
+   ]
+  },
+  {
+   "version": "1.0.80",
+   "date": "2026-12-16",
+   "title": "Desktop order book layout",
+   "tags": [
+    "Wallet",
+    "Exchange"
+   ],
+   "items": [
+    {
+     "tag": "Fixed",
+     "text": "The desktop order book keeps each price and total on one line so the digits stay together. Trading rules are unchanged."
+    }
+   ]
+  },
+  {
+   "version": "1.0.79",
+   "date": "2026-12-16",
+   "title": "Exchange prices and wallet updates",
+   "tags": [
+    "Wallet",
+    "Exchange",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "Changed",
+     "text": "The order book shows the latest 30 online offers on each side, lowest price first. You can show offline offers at the bottom."
+    },
+    {
+     "tag": "Changed",
+     "text": "Prices appear in USD first when a rate is available. The BTC amounts stay visible. Last swap shows the latest completed swap."
+    },
+    {
+     "tag": "Added",
+     "text": "A red label marks offers at least twice the current market price."
+    },
+    {
+     "tag": "Fixed",
+     "text": "The desktop wallet checks your node against the bundled node version. A wallet-only update no longer triggers a false warning."
+    },
+    {
+     "tag": "Security",
+     "text": "The wallet prevents overlapping node updates and checks file hashes to avoid repeating the same verified update."
+    }
+   ]
+  },
+  {
+   "version": "1.0.78",
+   "date": "2026-12-15",
+   "title": "Android payments and QR scanning",
+   "tags": [
+    "Wallet",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "Fixed",
+     "text": "Scan a QR code in the Android wallet without switching apps. The wallet still locks in the background."
+    },
+    {
+     "tag": "Added",
+     "text": "Choose a network fee and use Max to fill in the spendable amount. Check the memo before sending GNR to an exchange."
+    },
+    {
+     "tag": "Changed",
+     "text": "Tap the status light to check the node connection. The balance stays in place during sync."
+    }
+   ]
+  },
+  {
+   "version": "1.0.77",
+   "date": "2026-12-15",
+   "title": "Payment proofs and order book totals",
+   "tags": [
+    "Wallet",
+    "Exchange",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "Added",
+     "text": "Open an eligible sent payment in History to get its proof on desktop, Android or the extension."
+    },
+    {
+     "tag": "Added",
+     "text": "Review a whole side of the order book on desktop. Check BTC totals and estimated fees. Swaps start separately and some may not start."
+    },
+    {
+     "tag": "Added",
+     "text": "Choose Today or Yesterday in trade history on the website and desktop."
+    },
+    {
+     "tag": "Changed",
+     "text": "Community opens Talks in your browser. Release notes stay in the wallet under Updates. Right-click a message on the site to react."
+    },
+    {
+     "tag": "Fixed",
+     "text": "The desktop balance fits before the first frame appears."
+    }
+   ]
+  },
+  {
+   "version": "1.0.76",
+   "date": "2026-12-15",
+   "title": "Talks, payment alerts and trade history",
+   "tags": [
+    "Wallet",
+    "Exchange",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "Added",
+     "text": "The site and desktop wallet show completed swaps with proof in Talks. React to a message with a thumbs up or down."
+    },
+    {
+     "tag": "Added",
+     "text": "Filter trades by date on the site and desktop. The wallet exports the selected dates."
+    },
+    {
+     "tag": "Changed",
+     "text": "Android shows saved balances while checking the network. Enable payment alerts in Settings. Payment sounds have been updated across wallets."
+    },
+    {
+     "tag": "Changed",
+     "text": "Use the desktop wallet to trade. The extension keeps recovery tools for previous swaps and vaults."
+    }
+   ]
+  },
+  {
+   "version": "1.0.75",
+   "date": "2026-12-14",
+   "title": "Android launcher icon, precise fees and Hive OS installation links",
+   "tags": [
+    "Wallet",
+    "Mining",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "Fixed",
+     "text": "The Android launcher icon leaves more space around the G in standard and themed icons."
+    },
+    {
+     "tag": "Changed",
+     "text": "Android shows network fees to eight decimal places. Payment reviews and transaction details also show whole krypton. Sent totals already include the fee."
+    },
+    {
+     "tag": "Added",
+     "text": "Android has optional sounds for opening and leaving the app, locking, unlocking and sending a payment. Preview or mute them in Settings. Existing mute choices are kept."
+    },
+    {
+     "tag": "Fixed",
+     "text": "The mining guides now link directly to the signed Hive OS package 1.0.71. Working Flight Sheets need no change for this wallet update."
+    },
+    {
+     "tag": "Changed",
+     "text": "This release preserves the 1.0.71 node, miner and command-line wallet binaries. Consensus and transaction rules are unchanged."
+    }
+   ]
+  },
+  {
+   "version": "1.0.73",
+   "date": "2026-12-14",
+   "title": "Biometric payment confirmation and clearer light wallet sync on Android",
+   "tags": [
+    "Wallet",
+    "Security",
+    "Exchange"
+   ],
+   "items": [
+    {
+     "tag": "Added",
+     "text": "On Android, set up biometrics for each wallet to unlock it and confirm a payment after reviewing the details. You can still use your wallet password."
+    },
+    {
+     "tag": "Changed",
+     "text": "Android shows light wallet verification progress and resumes from saved progress. Restoring a wallet may require checking older payments. The phone does not store a full node database."
+    },
+    {
+     "tag": "Changed",
+     "text": "Android has a smaller logo, a new unlock screen, a theme switch at the top right and an optional startup sound."
+    },
+    {
+     "tag": "Fixed",
+     "text": "On desktop, GNR stays beside the amount. The full warning about unfinished swaps now appears in the swap section."
+    },
+    {
+     "tag": "Changed",
+     "text": "This release reuses the node and miner binaries from 1.0.71. It changes no chain rules, node behavior or mining behavior."
+    }
+   ]
+  },
+  {
+   "version": "1.0.72",
+   "date": "2026-12-14",
+   "title": "A native Android wallet and a clearer design across Genoryn",
+   "tags": [
+    "Wallet",
+    "Extension",
+    "Website",
+    "Talks",
+    "Security"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Added",
+     "text": "A native Android wallet for storing GNR, sending and receiving payments, scanning payment QR codes and viewing transaction history. It uses the same 24-word recovery phrase and supports the same ten languages as the desktop wallet."
+    },
+    {
+     "tag": "Added",
+     "text": "Android: encrypted backup export and import, recovery phrase verification, optional biometric unlock, automatic locking and dark and light themes. Password unlock remains available."
+    },
+    {
+     "tag": "Added",
+     "text": "Android checks for updates automatically when enabled. Before installation it verifies the project release signatures, the APK checksum and the Android signing certificate. Installation still needs approval in the Android installer."
+    },
+    {
+     "tag": "Changed",
+     "text": "The website, desktop wallet and browser extension have clearer navigation, spacing, cards and loading screens, with their existing colors and functions preserved. The layouts adapt to narrow screens and respect reduced-motion preferences."
+    },
+    {
+     "tag": "Added",
+     "text": "Talks has an emoji picker in the desktop wallet and on the website. It inserts emoji at the cursor, preserves the draft and supports the keyboard without sending a message."
+    },
+    {
+     "tag": "Changed",
+     "text": "This release reuses the node and miner binaries from 1.0.71. It changes no chain rules, node behavior or mining behavior."
+    }
+   ]
+  },
+  {
+   "version": "1.0.71",
+   "date": "2026-12-13",
+   "title": "The desktop wallet no longer freezes a few minutes after it starts",
+   "tags": [
+    "Wallet",
+    "Exchange"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Fixed",
+     "text": "The desktop wallet of 1.0.69 and 1.0.70 could freeze a few minutes after it started: the order book went empty, the Bitcoin server seemed not to answer, syncing stopped and Quit did nothing. The wallet's connection gate now runs on its own, so the wallet's other work can no longer hold it up. Thanks to minertes for the exact report and the tested fix."
+    },
+    {
+     "tag": "Changed",
+     "text": "In the order book, sell offers are listed from the highest price to the lowest, so the best sell and buy offers meet at the market price. Thanks to minertes for the suggestion."
+    }
+   ]
+  },
+  {
+   "version": "1.0.70",
+   "date": "2026-12-12",
+   "title": "Quick Swap shows every offer, Tor no longer stalls the wallet, and the browser extension syncs on mainnet",
+   "tags": [
+    "Wallet",
+    "Extension",
+    "Exchange",
+    "Privacy"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Changed",
+     "text": "Quick Swap lists every offer on the board for the amount you type, best price first: the price per GNR in BTC and dollars, how much it fills, the total and how far it is from the market price. You pick one and confirm once. If the offer changed after you saw it, nothing is paid and the new terms are shown."
+    },
+    {
+     "tag": "Fixed",
+     "text": "With Tor on, the wallet could stop syncing and show only \"GET /v1/header/0\". It now waits until Tor is ready, takes a new Tor circuit after a failure, waits longer for answers through Tor and tries again, and says what is happening. Nothing is ever sent around Tor."
+    },
+    {
+     "tag": "Fixed",
+     "text": "When a buy offer ran its time while nothing else was happening in the exchange, its bitcoin could stay at the offer's deposit address. Once the wallet has updated, it sends that bitcoin back to the wallet's own Bitcoin balance by itself, even for offers that ended weeks ago."
+    },
+    {
+     "tag": "Fixed",
+     "text": "The browser extension could not sync a wallet on mainnet, so balances did not show: a check refused the long request that verifies the chain. Please use the extension of 1.0.70 instead of the one in 1.0.69."
+    },
+    {
+     "tag": "Changed",
+     "text": "The browser extension opens every time: it shows a loading screen at once and recovers by itself when the browser has stopped it in the background. Its design is refined, and the full tab uses the whole width."
+    },
+    {
+     "tag": "Added",
+     "text": "Short sounds when the wallet opens and closes, each of which can be turned off. The site, the wallet and the extension now show their text in the Inter typeface as intended, and the proof of a swap is easier to read."
+    }
+   ]
+  },
+  {
+   "version": "1.0.69",
+   "date": "2026-12-12",
+   "title": "A browser extension wallet, one-click Tor, sounds, CUDA for GTX 10 cards and an SDK for exchanges",
+   "tags": [
+    "Wallet",
+    "Extension",
+    "Privacy",
+    "Mining",
+    "Exchange",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Added",
+     "text": "The Genoryn Krypton browser extension for Chrome, Brave and Edge: several wallets, private send and receive, history, contacts, payment proofs, vaults and the exchange with Quick Swap, in a popup or a full tab. It checks the chain as the light wallet does and locks itself after the time you choose. It does not mine, run a node or include Talks; for every feature, install the desktop wallet. It is installed from the release's zip file; a Chrome Web Store listing comes later."
+    },
+    {
+     "tag": "Added",
+     "text": "Privacy Center: Tor with one click and no proxy to type in. Fully private turns the wallet's own node off so every connection goes through Tor; Private with my node keeps the node running while the wallet's connections use Tor. On Windows the wallet starts the official Tor that comes with its installer."
+    },
+    {
+     "tag": "Fixed",
+     "text": "Closing the wallet right after a payment no longer leaves its change shown as on its way until the payment expires: the wallet keeps the signed transaction, sends it again if the network does not have it, and frees its coins once it has expired."
+    },
+    {
+     "tag": "Added",
+     "text": "Sounds for a payment received or sent, a swap done, a block found, a vault unlocked and errors, each of which can be turned off. Talks can be turned off entirely, with its own switches for the chat sound and notifications, and unread messages are counted on the menu."
+    },
+    {
+     "tag": "Added",
+     "text": "A News page in the wallet, charts and a timeline on the Vaults page, a compact Bitcoin balance card and an Exchanges section in the Developer Center."
+    },
+    {
+     "tag": "Added",
+     "text": "Mining: a second CUDA kernel for NVIDIA cards of compute capability 6.0 to 7.4, so GTX 10 series cards can mine with CUDA. It is new and not yet tested on a real GTX 10 card; reports are welcome. The CUDA kernel also reads memory with 8 threads per hash now: an RTX 5090 measured 125 MH/s against 58 MH/s with the previous kernel in the same test."
+    },
+    {
+     "tag": "Added",
+     "text": "The Exchange SDK (exchange-sdk in the repository) for exchanges and services: deposits through their own node, withdrawals and payment-proof checks, with privacy unchanged and nothing added to the chain. It still needs an independent review before production use."
+    },
+    {
+     "tag": "Added",
+     "text": "genoryn.io: an Exchanges page, a lookup for transactions and payment proofs on the home page, the extension on the Download page, a readable updates feed and new guides in every language. The network map now says the miner count is an estimate from the hashrate."
+    }
+   ]
+  },
+  {
+   "version": "1.0.68",
+   "date": "2026-12-11",
+   "title": "Refunds with proofs, contacts, a Privacy Center and an exchange price that follows the real offers",
+   "tags": [
+    "Wallet",
+    "Swap",
+    "Security",
+    "Talks",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Added",
+     "text": "Refunds: every bitcoin on its way back to you from an offer or a swap that did not complete, where it is now (in the wallet's Bitcoin balance, sent, or waiting for its time lock), the transaction, the address and the block. Each one has a proof anyone can check against the Bitcoin chain, and the wallet checks proofs others paste."
+    },
+    {
+     "tag": "Fixed",
+     "text": "Look and send back now looks at the wallet's Bitcoin balance address and at swap contracts too, and says where the bitcoin is: an ended buy offer and a swap refund go back to that balance. Bitcoin paid into a contract after its refund is now sent back as well."
+    },
+    {
+     "tag": "Changed",
+     "text": "The market price (gnr-price-3.1) is read from the offers nearest the market and the newest swaps, so a few far-off offers can no longer pull it up. Offers count from 20,000 sat. It still moves by at most a few percent an hour, and every wallet can check it with verifymarketprice."
+    },
+    {
+     "tag": "Added",
+     "text": "Contacts: save the people you pay by name and pick them when you send. They are kept in the wallet's encrypted file and never leave this computer."
+    },
+    {
+     "tag": "Added",
+     "text": "Privacy Center: whether your IP address can be seen, the proxy and Tor, how every connection is protected, what each server sees, and the privacy settings in one place. Developer Center: the node's API, JSON-RPC, live events, the SDK and a read-only console for calls to your own node."
+    },
+    {
+     "tag": "Changed",
+     "text": "The menu is grouped: Wallet, Exchange, Security, Network, Mining, Community and Tools. Market is now called Exchange, Vaults has its own page, and swap prices are shown in US dollars first."
+    },
+    {
+     "tag": "Changed",
+     "text": "Talks: one live chat with no room name, messages of up to 4,000 characters, and swap and refund proofs shared as cards that every reader can check. The forum has a members panel and topic cards."
+    },
+    {
+     "tag": "Fixed",
+     "text": "Restore: the button no longer stays greyed out after the password question is cancelled."
+    },
+    {
+     "tag": "Added",
+     "text": "genoryn.io: the Exchange page (the old Market address still leads there), a guide for exchanges, wallets and services (Integrate GNR), a page on telling real GNR from tokens that use its name on other chains, prices in dollars and a new 3D network map."
+    }
+   ]
+  },
+  {
+   "version": "1.0.67",
+   "date": "2026-12-09",
+   "title": "Vaults, a market price that follows the funded offers, and every graphics card at once",
+   "tags": [
+    "Wallet",
+    "Swap",
+    "Mining",
+    "Security",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Added",
+     "text": "Vaults, under Security, built on the hash and time locks the chain already has. A time vault cannot be moved by anyone before its date. A vault word (six or more different words of the recovery-phrase word list; the wallet suggests six) sends what the vault pays to a wallet that only the 24 words and the word together can spend, so a thief with the 24 words alone cannot take it. A scheduled transfer pays an address at a date and can be cancelled before. An inheritance goes to an heir unless you renew it in time. A wallet restored from the 24 words finds its vaults again. Losing the vault word of a time vault loses its coins: the wallet says so before every one."
+    },
+    {
+     "tag": "Changed",
+     "text": "The market price (gnr-price-3) stays within the funded offers: an offer counts once it has stood for an hour with its coins proven, and only by what its coins weigh. When no swap has counted for two days, the price heads for the middle of those offers, by at most 3 % an hour and never beyond twice or half the price of the swaps. Completed swaps stay its anchor, and every wallet can check it with verifymarketprice."
+    },
+    {
+     "tag": "Changed",
+     "text": "Mining: every graphics card of one miner now works at the same time (before, they took turns). The wallet shows each card's hashrate, temperature and power, pauses a card that reaches a temperature limit (85 °C unless you choose another or none), works out what the electricity costs against what the mining earns, and has a full-screen mining mode that shows no balance and no address. After an update, mining resumes when you unlock the wallet it pays."
+    },
+    {
+     "tag": "Changed",
+     "text": "Market: the order book and the Buy and Sell ticket on one screen, the price small above them; a Quick Swap that uses more than one offer shows its average price. GNR is the large figure wherever the Bitcoin balance stands beside it."
+    },
+    {
+     "tag": "Changed",
+     "text": "Wallet home: the GNR balance first with Send, Receive and Swap under it; a payment on its way shows calm steps, a bar and the confirmations counting up instead of yellow text."
+    },
+    {
+     "tag": "Added",
+     "text": "Security: choose when unlocked wallets lock themselves: after 1 hour, 24 hours (the default), 1 week, or never, with a clear warning; 1 week and never ask for the wallet's password and are kept in that wallet's encrypted file. The 24 words of one wallet, shown after its own password, and a backup file of one wallet, encrypted with a password you choose, to bring it back on this computer or another."
+    },
+    {
+     "tag": "Added",
+     "text": "History: a payment's details, with the recipient's full address to copy (for payments made from this version on). Trade history: the proof of a swap shows both chains clearly and can be copied as text."
+    },
+    {
+     "tag": "Added",
+     "text": "Your node: one switch between full node and light, and a health check that says what is wrong and what to do. Talks shows each writer's picture, in the wallet and on genoryn.io."
+    },
+    {
+     "tag": "Changed",
+     "text": "Security: this release was reviewed four times by independent reviewers before it was published, with attacks written as tests; everything they found is fixed. The report is on genoryn.io/audits."
+    },
+    {
+     "tag": "Changed",
+     "text": "genoryn.io: the network map has a network health panel (versions, agreement on the latest block, block time, mining power), and the trades page shows the proof of each swap on both chains."
+    }
+   ]
+  },
+  {
+   "version": "1.0.66",
+   "date": "2026-12-03",
+   "title": "A swap no longer stops to say that the Bitcoin server missed an answer",
+   "tags": [
+    "Swap",
+    "Wallet",
+    "Node",
+    "Website"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Fixed",
+     "text": "A swap showed \"the Bitcoin server did not answer\" as soon as mempool.space missed one answer, although nothing was wrong with the swap. Now blockstream.info stands in when mempool.space does not answer (and the other way round), each request is tried twice round, and a swap says that the server is away only after two minutes without an answer. Nothing was ever lost by it: a swap carries on by itself."
+    },
+    {
+     "tag": "Changed",
+     "text": "A payment the Bitcoin network already has counts as sent, so a send whose answer was lost is not reported as refused."
+    },
+    {
+     "tag": "Changed",
+     "text": "A Bitcoin server of your own, set under Swap, Bitcoin connection, stays the only one asked: the wallet's swap addresses are shown to no server but yours. The two public servers, mempool.space and blockstream.info, stand in for each other whichever of them is set."
+    },
+    {
+     "tag": "Changed",
+     "text": "Updates arrive at once. The wallet looks for a release every ten minutes instead of every hour and installs it the moment no swap runs and no offer is open. While one does, the wallet cannot restart (it would start locked), so the node and the miner are updated on their own at once, by the same signed installer, and the wallet itself follows when it is free. Automatic updates stay a switch under About."
+    },
+    {
+     "tag": "Added",
+     "text": "How many nodes there are: a node counts the addresses whose nodes introduced themselves to it in the last 24 hours (nodes_24h in /v1/netmap). No node can count the whole network; this is the part of it that met that node. genoryn.io shows an estimate of the computers and servers in the network instead, worked out from its hashrate."
+    },
+    {
+     "tag": "Fixed",
+     "text": "The wallet's About page showed a fee of 0.002 GNR per transfer. A transfer costs from 0.0000128 GNR, and About now shows the fee the wallet uses. It also names the contracts the chain has: hash and time locks, as in Bitcoin."
+    },
+    {
+     "tag": "Changed",
+     "text": "genoryn.io: Talks opens the live chat at once, with the forum one click away in the menu, and the home page opens with the live network map."
+    }
+   ]
+  },
+  {
+   "version": "1.0.65",
+   "date": "2026-12-01",
+   "title": "Every wallet is a node, and every node joins the one network",
+   "tags": [
+    "Node",
+    "Wallet",
+    "Network"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Fixed",
+     "text": "A new node in a home or an office where other nodes already ran could not connect to genoryn.io and stayed at block 0. A node took two of the public node's places for one address, because both built-in seed names lead to it, and the public node took four connections from one address at most. Now a node opens one connection to each public address, and a node takes eight from one address."
+    },
+    {
+     "tag": "Fixed",
+     "text": "A wallet in full-node mode whose own node had not caught up said the node's chain ends before the release's checkpoint. Until your node is at the tip, the wallet reads from genoryn.io, then from your node by itself; the miner too uses your node only once it is at the tip."
+    },
+    {
+     "tag": "Changed",
+     "text": "Every wallet runs its own full node and helps the network. At the first start of this version the wallet switches its node on once and says so; one switch under Your node goes back to light mode. It stays in light mode with less than 5 GB of free disk (the chain is about 1 GB today), and behind a proxy such as Tor, where a node would show this computer's address."
+    },
+    {
+     "tag": "Added",
+     "text": "Your node, a section of its own: watch your node on a map of its own with the nodes it is connected to, or the whole network around genoryn.io; see whether it is starting, looking for nodes, syncing (with its progress) or in sync, and which node the wallet reads from. The header and the Wallet page show it too. The nodes this wallet reads from and the proxy moved there from Settings."
+    },
+    {
+     "tag": "Added",
+     "text": "Your node asks your home router to open its port (NAT-PMP or UPnP), so nodes on the internet can connect to it too: only the node's own port, for 20 minutes at a time and renewed while it runs, only on the router on the way to the internet, never behind a proxy. One switch turns it off."
+    },
+    {
+     "tag": "Added",
+     "text": "Your node finds out whether the internet can reach it: when the wallet asks, genoryn.io tries to connect back to the wallet's own address on the node port (GET /v1/reach, on nodes run with --reach), at most once a minute for each address."
+    },
+    {
+     "tag": "Changed",
+     "text": "Other nodes may connect to the wallet's node unless you switch it off, so new nodes can sync from yours and the network grows through its nodes. A node that stops while the wallet runs is started again."
+    }
+   ]
+  },
+  {
+   "version": "1.0.64",
+   "date": "2026-12-01",
+   "title": "The network map glows in black and white, and Talks is one big chat",
+   "tags": [
+    "Wallet",
+    "Website",
+    "Talks"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Changed",
+     "text": "The network map in the black and white of genoryn.io: every point glows softly and signals run along its lines, like between neurons, and a new block sends a burst out of the middle. In the wallet, only you are green."
+    },
+    {
+     "tag": "Added",
+     "text": "Point at anything on the map and a card beside the pointer says what it is: a block, a miner, a node, an address it paid. In the wallet the console beside the map shows it too."
+    },
+    {
+     "tag": "Changed",
+     "text": "On genoryn.io the network map has a section of its own on the home page, large."
+    },
+    {
+     "tag": "Changed",
+     "text": "Genoryn Talks: the live chat is one big chat. Beside it, the people who take part, with when each was last active, and who is here now. The forum's boards carry genoryn.io's own icons."
+    },
+    {
+     "tag": "Fixed",
+     "text": "In the wallet's Talks, the Creator badge was white on white."
+    }
+   ]
+  },
+  {
+   "version": "1.0.63",
+   "date": "2026-12-01",
+   "title": "The network live in 3D, offer codes, and Genoryn Talks in the wallet",
+   "tags": [
+    "Wallet",
+    "Website",
+    "Market",
+    "Talks",
+    "Node"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Added",
+     "text": "The network map: the latest block, the miners of the last hour, the addresses the block paid and the nodes, live in 3D and about a minute late. On genoryn.io/network-map, small on the home page, and in the wallet: next to the Bitcoin balance, as a section of its own with a console of what happens, and on the Mining page with the most active miners. In the wallet, your own wallet and node are bright green; the website shows nobody's."
+    },
+    {
+     "tag": "Added",
+     "text": "Nodes answer GET /v1/netmap: one snapshot a minute, the same for every visitor, with nodes named without their address."
+    },
+    {
+     "tag": "Added",
+     "text": "Offer codes: every offer has a code like GNR-7F3A-92D0-11BC and a link to share. Paste a code into the Market, on the website or in the wallet, to find the offer. Nodes answer GET /v1/swap/offer/{code}."
+    },
+    {
+     "tag": "Added",
+     "text": "The market shows what you can sell for right now (the best buy offer), what you can buy for right now (the best sell offer), and the last swap with its amounts, in dollars and in bitcoin."
+    },
+    {
+     "tag": "Added",
+     "text": "Genoryn Talks in the wallet: the live #General chat, to read without an account. To write, link the wallet with a code you confirm on genoryn.io. The link can only write in the chat; it has nothing to do with the wallet or its coins."
+    },
+    {
+     "tag": "Changed",
+     "text": "Publishing an offer takes four clear steps, and the price and Quick Swap are chosen separately: ticking Quick Swap no longer switches on Follow the market."
+    },
+    {
+     "tag": "Changed",
+     "text": "Genoryn Talks: one chat room, #General, with every message of the old rooms in it. Links of any kind are never posted, also written apart, so nobody is led away to a scam. Flooding mutes the writer for a while. The forum's front page uses the whole screen."
+    }
+   ]
+  },
+  {
+   "version": "1.0.62",
+   "date": "2026-11-30",
+   "title": "A swap finishes even when a wallet is closed",
+   "tags": [
+    "Swap",
+    "Wallet",
+    "Node"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and miners on older versions keep working with this one. Coins, wallets and offers carry over."
+    },
+    {
+     "tag": "Fixed",
+     "text": "A buyer whose wallet was closed when the seller took the bitcoin, and stayed closed until the GNR lock ended, could lose the GNR: only the buyer's own wallet could claim it, and after the lock ended the seller's wallet refunded it. Now each wallet hands the other one what finishes its step, and the swap finishes even while one of them, or both, are closed."
+    },
+    {
+     "tag": "Added",
+     "text": "Once the seller's wallet has taken the bitcoin, it sends the buyer's GNR to the buyer itself. The buyer's wallet finds it by itself when it opens again."
+    },
+    {
+     "tag": "Added",
+     "text": "If the seller's wallet did not take the bitcoin in time, it sends the buyer's own signed refund, so the buyer's bitcoin comes back while the buyer's wallet is closed."
+    },
+    {
+     "tag": "Added",
+     "text": "When a GNR lock has ended unclaimed and the secret never appeared, the buyer's wallet sends the seller's GNR back, so the seller has it while the seller's wallet is closed."
+    },
+    {
+     "tag": "Added",
+     "text": "Nodes that watch swaps: a node with a Bitcoin server finishes these steps for wallets that are away. Wallets hand their swaps to genoryn.io and to every node they use, so a swap never depends on one server. Every step can only pay the address the swap fixed, and no key leaves a wallet."
+    },
+    {
+     "tag": "Added",
+     "text": "If the GNR of a swap comes back to a seller that already took the bitcoin, the seller's wallet sends it to the buyer, who paid for it."
+    },
+    {
+     "tag": "Changed",
+     "text": "Swaps run only between wallets of 1.0.62 or later, since an older wallet cannot finish a swap for the other side. A request or accept from an older wallet is refused before anything is locked or paid."
+    },
+    {
+     "tag": "Changed",
+     "text": "A locked wallet with a swap that is not finished says so, on the unlock screen and inside the app, and automatic updates wait until every swap of every wallet is finished."
+    }
+   ]
+  },
+  {
+   "version": "1.0.61",
+   "date": "2026-11-28",
+   "title": "A network split for hours heals by itself",
+   "tags": [
+    "Node",
+    "Network"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: which chain counts is decided exactly as before, by the most work. Nodes, wallets and miners on older versions keep working with this one. Coins, wallets, offers and swaps in progress carry over."
+    },
+    {
+     "tag": "Fixed",
+     "text": "When the network was split for more than about 500 blocks (eight hours or more) and both parts kept mining, a node on the lighter part could stay on it after the parts met again: it downloaded the first 500 blocks of the heavier branch, and asked for the same 500 again and again instead of the rest. Its miners went on mining a branch that could not win. A node now asks for the next blocks after the ones it already holds, and moves to the heavier chain once it has enough of it. In a test, a split of 1,500 against 1,600 blocks healed by itself within about three minutes; with older nodes it did not heal."
+    },
+    {
+     "tag": "Fixed",
+     "text": "A node sends the blocks a peer asks for in the order it asked for them. They could leave out of order, arrive before their parents and be fetched twice; while catching up on a long branch, the peer could even be disconnected for it. Blocks a node asked for are no longer held against the peer that sends them."
+    },
+    {
+     "tag": "Changed",
+     "text": "To heal such a split, the lighter part needs nodes of 1.0.61. A node of 1.0.61 on the lighter part also heals with older nodes on the heavier part."
+    }
+   ]
+  },
+  {
+   "version": "1.0.60",
+   "date": "2026-11-28",
+   "title": "Nodes on different branches agree at once, also at the same height",
+   "tags": [
+    "Node",
+    "Network"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: which chain counts is decided exactly as before, by the most work. Nodes, wallets and miners on older versions keep working with this one. Coins, wallets, offers and swaps in progress carry over."
+    },
+    {
+     "tag": "Fixed",
+     "text": "Two nodes that met on different branches of the same height did not exchange them: a node asked a peer for its chain only when the peer had more blocks. They agreed only when the next block was found, usually within a minute. A node now also asks when the peer's latest block is one it does not have and the peer is at most 100 blocks below it, so the heavier branch is found at once, also when it has fewer blocks because it was mined at a higher difficulty."
+    },
+    {
+     "tag": "Changed",
+     "text": "Such a request is made at most three times for the same block, so a peer is never asked again and again. The blocks that arrive are checked as always; a branch with the same work as the node's own changes nothing."
+    },
+    {
+     "tag": "Changed",
+     "text": "Mixed networks work: a node of this version finds the heavier branch from older nodes as well. An older node still waits for the next block, as before."
+    }
+   ]
+  },
+  {
+   "version": "1.0.59",
+   "date": "2026-11-28",
+   "title": "The wallet on several screens, and a miner that stops without freezing the display",
+   "tags": [
+    "Wallet",
+    "Mining"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and wallets on older versions keep working with this one. Coins, wallets, offers and swaps in progress carry over."
+    },
+    {
+     "tag": "Added",
+     "text": "Any section of the wallet opens in a window of its own: Mining on one screen, Swap on another, the Wallet on a third. Right-click a section in the list and choose Open in a separate window, or press the small button at the foot of the list or the one beside the page's title; Ctrl+click and the middle mouse button do the same. Every window is the same live wallet: what you do in one shows in the others at once, and they share the theme, the language and the lock."
+    },
+    {
+     "tag": "Added",
+     "text": "A section's window shows that section alone, without the list; its menu button brings the list in when you want it. There is one window per section: asked for again, it comes to the front."
+    },
+    {
+     "tag": "Added",
+     "text": "The wallet remembers where its windows were and which sections were open, and opens them there again at the next start, after an update as well. A window whose screen is no longer attached opens on a screen that is."
+    },
+    {
+     "tag": "Changed",
+     "text": "Closing the main window leaves the sections' windows open. With no window left, the wallet keeps running only while it has work (the miner, an offer, a swap), as before. The desktop icon shows the main window of the wallet that is running."
+    },
+    {
+     "tag": "Fixed",
+     "text": "Stopping the miner froze the display for a moment and could leave a blank, white window. The wallet ended the miner's process by force in the middle of its work on the graphics card, and the display driver recorded an error each time. The miner is now told to stop: it finishes the batch that is running (about a tenth of a second), releases the card and ends by itself. The same holds when the wallet quits, when Start is pressed again and when an update is installed. On the card we test with, an NVIDIA RTX 5090, the driver logged its error when the miner was ended by force and none when it was told to stop."
+    },
+    {
+     "tag": "Changed",
+     "text": "The update from 1.0.58 to this version still ends a running miner the old way, one last time: it is the old wallet that does it."
+    },
+    {
+     "tag": "Changed",
+     "text": "The Stop button says that the miner is stopping until it has ended, and the miner's status then reads stopped, without a line of its progress after it."
+    },
+    {
+     "tag": "Fixed",
+     "text": "A new window is dark from its first moment; it used to be white until its page had drawn."
+    },
+    {
+     "tag": "Changed",
+     "text": "krypton-miner has a new option, --stdin-control: with it the miner ends in order when the line stop arrives on its standard input. The wallet starts its miner this way. Without the option nothing changes, so a miner on a rig or under Hive OS runs as before."
+    }
+   ]
+  },
+  {
+   "version": "1.0.58",
+   "date": "2026-11-27",
+   "title": "Payments you can follow, addresses that are checked, and swaps you can prove on both chains",
+   "tags": [
+    "Wallet",
+    "Swap",
+    "Market"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and wallets on older versions keep working with this one. Coins, wallets, offers and swaps in progress carry over."
+    },
+    {
+     "tag": "Added",
+     "text": "A payment that merges coins first shows what it is doing. When your coins are in many small notes, the wallet merges them before it can pay. Instead of a line of text there is now a count of the transactions that are left, a bar, and the three steps: merge, next block, send. The payment follows by itself; keep the wallet open until it is sent."
+    },
+    {
+     "tag": "Added",
+     "text": "A payment is in the list at once. As soon as it is sent it stands there as on its way, and as confirmed once it is in a block. A window shows the amount and the recipient, with Copy payment proof and a link to the explorer, so the proof is at hand without a walk through History."
+    },
+    {
+     "tag": "Changed",
+     "text": "The balance says what is moving instead of one figure called pending: what is on its way out, the change that comes back with the next block, and what is coming in. A payment to you counts in the balance once it is in a block. If a payment of yours does not get into a block in time, the wallet says so and that the amount is back in your balance."
+    },
+    {
+     "tag": "Added",
+     "text": "The latest five transactions on the Wallet page, below Send and Receive and above the charts. A payment of yours has Copy proof, every other row its transaction ID or its block, and each opens in the explorer."
+    },
+    {
+     "tag": "Changed",
+     "text": "Receive shows your full address first, with its QR code. A full address works always, straight from wallet to wallet. The short address is one press away and has its own QR code, with a note on what it depends on: a node has to know it. A small (i) in Receive and in Send explains the two."
+    },
+    {
+     "tag": "Security",
+     "text": "An address is checked where you use it. After Copy the wallet reads the clipboard back and says whether it holds exactly your address, so a program that swaps addresses in the clipboard is noticed. In Send, the recipient is checked as you type or paste: a valid full address, a short address the nodes know, an address of another network, or not an address at all."
+    },
+    {
+     "tag": "Added",
+     "text": "Your Bitcoin addresses are in the Bitcoin card, on the Wallet tab and on the Swap tab: the address of the balance, and the deposit address of each buy offer that is open, each with Copy and a QR code."
+    },
+    {
+     "tag": "Added",
+     "text": "A completed swap can be checked on both chains. In the trade history, in the wallet and on genoryn.io/trades, a swap opens to its proof: the claim of the GNR and its block, the hash lock, the secret, the Bitcoin payment into the swap's contract and the Bitcoin transaction that took it with the secret, with links to public explorers. The page works out SHA-256 of the secret itself and shows that it is the hash lock. Nodes on 1.0.58 write the two Bitcoin transactions down for every swap whose bitcoin they find; older swaps show the GNR side, the secret and the mark that the bitcoin was found."
+    },
+    {
+     "tag": "Changed",
+     "text": "/v1/swap/history and the swaps of /v1/market have a new field btc for a verified swap: funding (transaction and output), funded_height and claim. Fields that were there stay as they are."
+    },
+    {
+     "tag": "Changed",
+     "text": "Buy GNR comes first, in Publish an offer and in Quick Swap, and is what the form opens with. Max is on both sides: on the GNR you can sell and on the bitcoin you can spend, less the fees, in every unit. The market's filter takes a ceiling in bitcoin as well as in GNR."
+    },
+    {
+     "tag": "Fixed",
+     "text": "The command-line wallet accepts an address that was pasted with line breaks or in capitals, as the wallet window does, and reports a merge with its steps."
+    },
+    {
+     "tag": "Fixed",
+     "text": "With a Bitcoin Core node as the wallet's Bitcoin server, a look at the balance that met another look failed at once, because Bitcoin Core scans for one caller at a time. The wallet now waits a few seconds for its turn."
+    },
+    {
+     "tag": "Fixed",
+     "text": "On genoryn.io the headings of number columns are translated in every language, and on the market page the total of the swaps in progress has room on a phone."
+    }
+   ]
+  },
+  {
+   "version": "1.0.57",
+   "date": "2026-11-27",
+   "title": "A swap your wallet pays never asks you to pay, change is shown as change, and a Refresh button",
+   "tags": [
+    "Swap",
+    "Security",
+    "Wallet"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and wallets on older versions keep working with this one. Coins, wallets and swaps in progress carry over. The market's rules of 1.0.56 stay as they are."
+    },
+    {
+     "tag": "Fixed",
+     "text": "A swap that your wallet pays from the Bitcoin balance could, for a moment, tell you to pay its contract yourself and show the contract's address. It happened when two purchases were paid one after the other: right after the first payment the Bitcoin server did not list the change yet, the wallet took the balance for empty, and the page offered a payment by hand until the wallet looked again and paid by itself. With a Bitcoin Core node as the wallet's Bitcoin server that lasted until the first payment's block. Anyone who had followed it would have paid a second time. No bitcoin was lost: a second payment into a contract comes back when the contract's lock ends. The wallet now knows the change of its own payments without asking a server, so the next payment follows at once."
+    },
+    {
+     "tag": "Security",
+     "text": "A swap the wallet pays never shows where to pay. Its card has no contract address, no payment details and no Pay now, in any state. If the balance cannot pay, the wallet says that it pays by itself as soon as the bitcoin is there, and that otherwise the swap ends, nothing is paid and the seller's GNR returns to them."
+    },
+    {
+     "tag": "Fixed",
+     "text": "Change is shown as change. When your wallet pays with a coin, what is left of it comes back to the balance as a new coin, and that coin waits for a block like any other. The balance showed it as confirming, like a deposit someone had sent, with a note about its sender. It now says that this is your change, on its way into a block, and what your own payment pays."
+    },
+    {
+     "tag": "Changed",
+     "text": "What change can do before its block: swaps that are already running are paid from it at once, and a buy offer can be published from it. A new purchase starts once it is in a block, usually within about ten minutes, because a seller's wallet counts only bitcoin it can see in a block. When a block is all that is missing, the wallet says so and no longer asks you to add bitcoin."
+    },
+    {
+     "tag": "Added",
+     "text": "Refresh: a small button in the top bar loads everything again, now. You stay on the same tab and at the same place, and what you typed stays. F5 and Ctrl+R do the same. A page that is loaded anew, as after choosing another language, comes back on the tab it was on."
+    }
+   ]
+  },
+  {
+   "version": "1.0.56",
+   "date": "2026-11-27",
+   "title": "A strict market: every offer has its coins behind it, and nobody buys on a promise",
+   "tags": [
+    "Swap",
+    "Security",
+    "Wallet",
+    "Site"
+   ],
+   "items": [
+    {
+     "tag": "",
+     "text": "No change to the rules of the chain: nodes and wallets on older versions keep working with this one. Coins, wallets and swaps in progress carry over. What changes is what the offer board lists and what a wallet agrees to."
+    },
+    {
+     "tag": "Security",
+     "text": "A buy offer is listed only when its bitcoin is there. Publishing one pays its bitcoin from your Bitcoin balance to an address of your own wallet made for that offer; the board looks the address up on the Bitcoin chain and lists the offer once the amount is there, confirmed and unspent. A buy offer with nothing behind it is refused. Until now one could be published without any bitcoin."
+    },
+    {
+     "tag": "Security",
+     "text": "A buy offer whose bitcoin leaves its address is taken down. The board looks every deposit up again every few minutes; when the bitcoin is clearly gone, the offer comes off the board and its wallet shows it as ended and says why. A Bitcoin server that does not answer takes nothing down."
+    },
+    {
+     "tag": "Security",
+     "text": "Buying is paid from the wallet's Bitcoin balance, and from nowhere else. Add bitcoin to the balance once; every purchase then starts and completes by itself. When the balance is short the wallet starts nothing, says how much is missing and offers to add bitcoin. Bitcoin that a running purchase still has to pay is kept aside: it cannot buy a second time and cannot be sent out."
+    },
+    {
+     "tag": "Security",
+     "text": "A seller's wallet locks GNR only for a buyer whose bitcoin it has seen itself on the Bitcoin chain, in the buyer's own wallet, and only if the board does not count that bitcoin as promised to another seller. This holds for offers on the board and for swaps by codes."
+    },
+    {
+     "tag": "Changed",
+     "text": "Paying by hand is gone. The dialog that takes an offer no longer offers to pay to a new address or to pay by hand after the seller's GNR is locked, and a seller can no longer open an offer to any buyer. Someone could use those to have a seller's GNR locked for a day and never pay: it cost the seller time, never coins, and it cost the taker nothing."
+    },
+    {
+     "tag": "Changed",
+     "text": "Buy offers that were on the board without bitcoin were removed when the node updated. Sell offers, which already had to prove their GNR, stayed, and so did swaps in progress. A swap that was running when you update finishes the way it started."
+    },
+    {
+     "tag": "Fixed",
+     "text": "Market totals say what is there. For sale is now an amount of GNR, with its share of all GNR issued and its worth at the market price. It used to show, in dollars beside a GNR coin, the sum of what sellers ask, which read as if more GNR were offered than exists. All of it is GNR its sellers have proven. Wanted is the bitcoin on deposit. /v1/swap/offers returns the sums as for_sale_gnr, wanted_sats and issued."
+    },
+    {
+     "tag": "Added",
+     "text": "A bitcoin deposit that waits says why. Under the Bitcoin balance the wallet shows how long the payment has been seen, the fee its sender paid, what blocks take now, and within about how many blocks that fee is enough. The bar is the time waited against that. When the fee is below what blocks take, the wallet says that it waits until fees fall, and the bar does not pretend to fill."
+    },
+    {
+     "tag": "Added",
+     "text": "Speed up: when a deposit's sender paid too little, the wallet can pay the difference. It sends the waiting bitcoin on to the balance's own address with a fee that makes miners take both payments together. The exact fee is shown first, the wallet's password is asked, the fee is never more than a twentieth of the deposit, and nothing leaves the wallet but the fee."
+    },
+    {
+     "tag": "Fixed",
+     "text": "The wallet fits every window width. In a window narrower than a wide monitor the History table squeezed the recipient into a column one letter wide, and the total of all wallets was cut to three dots. The history now turns into a list when seven columns have no room, and bars, tables and figures give way before they are squeezed."
+    },
+    {
+     "tag": "Fixed",
+     "text": "The top bar measures itself: when it does not fit it drops the words on its buttons, then the hashrate, then the total of all wallets, instead of pushing the page sideways. This showed with two or more wallets on a 1366-pixel screen."
+    },
+    {
+     "tag": "Changed",
+     "text": "Market: buy offers come first and sell offers second, in the wallet and on genoryn.io."
+    },
+    {
+     "tag": "Added",
+     "text": "Send: a Max button fills in the most one payment can send. Coins that sit in many small notes are merged first, and each merge pays the fee; the amount allows for that. GNR set aside for an open sell offer is not part of it."
+    },
+    {
+     "tag": "Fixed",
+     "text": "The menu of a wallet in the list of wallets (Rename, Copy short address, Delete) opens above the list instead of being cut off by it."
+    },
+    {
+     "tag": "Changed",
+     "text": "Addresses are shown by their two ends, as in gnrs1k7q2m9x4…y0u1i2, in the list of wallets, the wallet switcher and the history."
+    },
+    {
+     "tag": "Fixed",
+     "text": "genoryn.io on phones: tables in the documentation and on the help pages turn into cards with each column named, figures are no longer cut to three dots, and a label the light theme made unreadable can be read again."
+    },
+    {
+     "tag": "Changed",
+     "text": "For node operators: a node lists buy offers only if it can read the Bitcoin chain (KRYPTON_BTC_API: an Esplora address, or rpc: and a Bitcoin Core address on the same computer). Without it the board lists sell offers only. Nothing else changes for a node."
+    }
+   ]
+  }
+ ]
+}

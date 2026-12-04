@@ -1,0 +1,40 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "kryptond"
+description = "Genoryn Krypton full node"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+krypton-crypto.workspace = true
+krypton-core.workspace = true
+krypton-zk.workspace = true
+krypton-pow.workspace = true
+krypton-store.workspace = true
+krypton-p2p.workspace = true
+krypton-light.workspace = true
+krypton-wallet-core.workspace = true
+krypton-swap = { path = "../../crates/krypton-swap" }
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+hex.workspace = true
+tokio.workspace = true
+axum.workspace = true
+tower-http.workspace = true
+clap.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+parking_lot.workspace = true
+redb.workspace = true
+rand.workspace = true
+futures.workspace = true
+# Opening the P2P port on a home router (--portmap): UPnP, and the router's address for NAT-PMP.
+igd-next = { version = "0.18", default-features = false, features = ["aio_tokio"] }
+netdev = { version = "0.48", default-features = false, features = ["gateway"] }
+
+[dev-dependencies]
+tempfile.workspace = true

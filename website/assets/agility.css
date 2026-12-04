@@ -1,0 +1,27 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+/* The news card and long-form article share one monochrome cover. */
+.agility-art {
+  display: grid;
+  width: 100%;
+  align-content: center;
+  background: #070707;
+  border: 1px solid #292929;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.agility-art img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+#news-agility :is(h2, .news-summary) { display: block; overflow-wrap: anywhere; }
+#news-agility .news-read::after { content: " ↗"; }
+.agility { overflow-wrap: anywhere; }
+.agility .pg-head { max-width: none; }
+.agility-intro { display: grid; gap: clamp(22px, 4vw, 60px); align-items: center; }
+.agility-meta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 18px; }
+.agility-meta time { font: 500 13px var(--font-mono); color: var(--text-secondary); }
+.agility-body { max-width: 840px; margin: 0 auto; }
+.agility-body .pg-sec { padding-block: clamp(24px, 4vw, 42px); }
+.agility-hash { display: grid; gap: 8px; margin: 24px 0; color: var(--text-secondary); font-size: 14px; }
+.agility-hash code { min-width: 0; white-space: normal; padding: 14px; line-height: 1.6; user-select: all; }
+@media (min-width: 961px) {
+  #news-agility:first-child .agility-art { width: 48%; }
+  .agility-intro { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+}

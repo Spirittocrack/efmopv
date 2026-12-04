@@ -1,0 +1,17 @@
+{
+ "_review": "machine",
+ "90e01b7981": "Genoryn-Nachrichten",
+ "8b3d7fc986": "Lies Beiträge, sieh dir Videos an und verfolge Ankündigungen aus der Genoryn-Community.",
+ "3c784a16cf": "Kurzvideos",
+ "7179ea0035": "Filter löschen",
+ "0577c23dcf": "Wie Genoryn neue Algorithmen testen, frühere Transaktionen prüfen und den Zugang zu bestehenden Wallets erhalten will.",
+ "100db3fe9d": "Genoryn Krypton 1.0.79 ist jetzt für den Mac verfügbar",
+ "3fc2e3f424": "Die Vorschau für macOS 14+ läuft auf Macs mit Apple-Chip oder Intel-Prozessor. Sie enthält die GNR-Wallet, die GNR/BTC-Börse und Quick Swap. Ein Miner ist nicht enthalten.",
+ "7f0683ec6a": "Während sich der vollständige Knoten im Hintergrund synchronisiert, prüft die Wallet die Daten im Light-Modus. Sobald die Blockketten übereinstimmen, wechselt sie zum lokalen Knoten. Bricht die Verbindung ab, kehrt sie in den Light-Modus zurück. Wallet und Transaktionsverlauf bleiben erhalten.",
+ "7100a93767": "Wählen Sie die universelle DMG- oder ZIP-Datei und prüfen Sie vor dem Öffnen die signierten Prüfsummen. Die Vorschau wurde weder mit einer Apple Developer ID signiert noch von Apple notarisiert. macOS kann den Start blockieren.",
+ "5910c059ea": "Für macOS herunterladen",
+ "03f0500f36": "Zurück zu den Nachrichten",
+ "cddb751b90": "Ältere Beiträge laden",
+ "3af7c3a3bf": "Aktiviere JavaScript, um die Nachrichten zu lesen.",
+ "7477c17c04": "Nachrichten durchsuchen"
+}

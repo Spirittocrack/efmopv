@@ -1,0 +1,159 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Mine Genoryn Krypton (GNR) on GPU or CPU: Mining Guide</title>
+<meta name="description" content="Mine Genoryn Krypton (GNR) with an NVIDIA or AMD GPU or a CPU, straight from the wallet. No pool needed: every miner is paid by its share of the work.">
+<!--SEO:mining-->
+<link rel="icon" href="/assets/genoryn-mark-dark.svg" type="image/svg+xml">
+<!--FX_HEAD-->
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/fx.css">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/assets/mining-guide.css">
+</head>
+<body data-page="mining">
+<!--NAV-->
+<main id="top" class="wrap">
+  <div class="page-head">
+    <div>
+      <span class="eyebrow">KryptoHash v1</span>
+      <h1 class="h2 glow">Mine GNR on your GPU or CPU</h1>
+      <p class="lead">Every miner is paid in proportion to its work: 1 % of the hashrate earns about 1 % of the rewards. No pool or permission needed: point the miner at a node and your address.</p>
+    </div>
+    <div class="mg-shortcuts">
+      <a class="btn btn-primary" href="/download"><svg class="ni" aria-hidden="true"><use href="#n-download"/></svg>Download</a>
+      <a class="btn" href="#check"><svg class="ni" aria-hidden="true"><use href="#n-check"/></svg>Check your miner</a>
+      <a class="btn" href="#calc"><svg class="ni" aria-hidden="true"><use href="#n-market"/></svg>Mining and price calculator</a>
+      <a class="btn" href="#miners"><svg class="ni" aria-hidden="true"><use href="#n-gauge"/></svg>Addresses mining in each block</a>
+    </div>
+  </div>
+  <div class="mg">
+    <nav aria-labelledby="mg-options">
+      <h2 id="mg-options">Choose your setup</h2>
+      <div class="mg-nav">
+        <a href="#desktop-mining" class="glass mg-choice">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="3"/><path d="M12 17v4m-5 0h10"/></svg>
+          <span><b>Desktop wallet</b><small translate="no">Windows · Linux</small></span></a>
+        <a href="#command-line" class="glass">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>
+          <span><b>Command line</b><small translate="no">krypton-miner</small></span></a>
+        <a href="#hiveos" class="glass">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h1m-1 11h1m4-11h6m-6 11h6"/></svg>
+          <span><b>Hive OS</b><small translate="no">Flight Sheet · v<!--HIVEOS_VERSION--></small></span></a>
+      </div>
+    </nav>
+    <section id="desktop-mining" class="glass mg-panel mg-desktop" aria-labelledby="mg-wallet">
+      <div>
+        <h2 id="mg-wallet"><svg class="ni" aria-hidden="true"><use href="#n-wallet"/></svg>Desktop wallet</h2>
+        <ol>
+          <li><a href="/download">Download the desktop wallet</a> and create or unlock the wallet that should receive the rewards.</li>
+          <li>Open <b>Mining</b>. Choose <b>Automatic</b> to use an available GPU or fall back to the CPU. Set a CPU limit.</li>
+          <li>Check the payout wallet and press <b>Start mining</b>. Watch the hashrate and shares. Press <b>Stop</b> to pause.</li>
+        </ol>
+        <div class="mg-links"><a class="btn btn-primary" href="/download"><svg class="ni" aria-hidden="true"><use href="#n-download"/></svg>Download</a><a href="#check">Check your miner</a></div>
+      </div>
+      <figure>
+        <img src="/assets/shots/mining-v1.0.86.png" width="1440" height="980" decoding="async" alt="">
+        <figcaption><span>Mining controls in a demo wallet</span><small class="capture-note">Interface previews with sample data.</small></figcaption>
+      </figure>
+    </section>
+    <div class="mg-pair">
+      <section id="command-line" class="glass mg-panel" aria-labelledby="mg-cli">
+        <h2 id="mg-cli"><svg class="ni" aria-hidden="true"><use href="#n-term"/></svg>Command line</h2>
+        <ol>
+          <li>Install the <a href="/download">desktop package</a>. Save only your public payout address in <code>address.txt</code>. Never enter your recovery phrase or private keys.</li>
+          <li>List available devices.
+            <pre class="code" tabindex="0">krypton-miner --list-devices</pre></li>
+          <li>With a <a href="/full-node">local node</a> running, choose one command. The second limits CPU use to 50 %.
+            <pre class="code" tabindex="0">krypton-miner --node http://127.0.0.1:30334 --address-file address.txt --backend auto</pre>
+            <pre class="code" tabindex="0">krypton-miner --node http://127.0.0.1:30334 --address-file address.txt --backend cpu --max-cpu 50</pre></li>
+        </ol>
+        <details><summary>How shares reach the network</summary>
+          <p>The miner asks a node for work, searches nonces against the share target and submits every share; the node relays it to the network and turns a solution into a block when it also meets the block target. GPU results are re-verified on the CPU before submission. Its status line shows your share of the network and expected GNR per day.</p>
+        </details>
+      </section>
+      <section id="hiveos" class="glass mg-panel" aria-labelledby="mg-hive">
+        <h2 id="mg-hive"><svg class="ni" aria-hidden="true"><use href="#n-node"/></svg>Hive OS</h2>
+        <ol>
+          <li>In <b>Receive</b>, publish and copy your short address. Add it to Hive OS as a GNR wallet.</li>
+          <li>
+            <p>The latest Hive OS miner package is <code><!--HIVEOS_VERSION--></code>. Wallet releases can have a different version. In your Flight Sheet, choose <b>Custom</b> and paste this link into <b>Installation URL</b>.</p>
+            <p><a class="mono" href="<!--HIVEOS_PACKAGE-->" translate="no" rel="noopener"><!--HIVEOS_PACKAGE--></a></p>
+            <p translate="no"><a href="https://github.com/genoryn/genoryn/releases/download/v<!--HIVEOS_VERSION-->/SHA256SUMS" rel="noopener">SHA256SUMS</a> · <a href="https://github.com/genoryn/genoryn/releases/download/v<!--HIVEOS_VERSION-->/SHA256SUMS.sig" rel="noopener">SHA256SUMS.sig</a></p>
+          </li>
+          <li>Set the algorithm to <code>kryptohash</code> and the wallet template to <code>%WAL%</code>. Verify the package before applying the Flight Sheet.</li>
+        </ol>
+        <p>Use your <code>gnrs1…</code> address as the wallet and <code>https://genoryn.io</code> or your farm's node as the pool URL. The package checks the miner's SHA-256 before every start and reports hashrate and shares to the Hive dashboard. See the <a href="https://github.com/genoryn/genoryn/blob/main/docs/hiveos/README.md" rel="noopener">Hive OS guide</a> for setup and verification.</p>
+      </section>
+    </div>
+  </div>
+  <div class="stats" style="margin-bottom:26px">
+    <div class="glass stat"><b>125 MH/s</b><span>RTX 5090 (CUDA, measured with 1.0.69)</span></div>
+    <div class="glass stat"><b>1.4 MH/s</b><span>Core Ultra 9 285K, 24 threads</span></div>
+    <div class="glass stat"><b>2 GiB</b><span>Dataset at launch (+4 MiB per epoch)</span></div>
+    <div class="glass stat"><b>~1 ms</b><span>Light verification per block</span></div>
+  </div>
+  <section class="glass card mc" id="miners" aria-labelledby="miners-h">
+    <div class="mk-head"><h2 class="h3" id="miners-h">Addresses mining in each block</h2><span class="muted"><span class="dot live ok"></span> live</span></div>
+    <p class="muted mk-fine">Every block credits the address that found it and the addresses whose shares it carries. This counts them block by block, from the blockchain: how many addresses are mining now.</p>
+    <div class="mc-now mn-now">
+      <div class="mc-hl"><span>Addresses per block, average</span><b id="mnAvg">—</b><em id="mnAvgN">&nbsp;</em></div>
+      <div><span>In the latest block</span><b id="mnLast">—</b><em id="mnLastN">&nbsp;</em></div>
+      <div><span>Different addresses in the last 60 blocks</span><b id="mnHour">—</b><em>about an hour</em></div>
+      <div><span>Different addresses in the last 1,440 blocks</span><b id="mnDay">—</b><em>about a day</em></div>
+    </div>
+    <div class="mn-chart"><div class="gk-card-head"><h3>Addresses with shares, block by block</h3><b id="mnRange">—</b></div><div id="mnChart"></div></div>
+    <p class="muted mk-fine mn-note">An address is where rewards are paid, not a person or a machine: one address may stand for many computers, and one miner may use several. A block that is found quickly carries few shares, so few addresses; the average over the last hour is the steadier figure.</p>
+  </section>
+  <section class="glass card mc" id="calc" aria-labelledby="calc-h">
+    <div class="mk-head"><h2 class="h3" id="calc-h">Mining and price calculator</h2><span class="muted"><span class="dot live ok"></span> live</span></div>
+    <p class="muted mk-fine">What you would mine if you joined now with 1 or 1,000 GPUs (live from the blockchain), what one computer mines in any year to come, how scarce GNR becomes, and what it would be worth at a share of Bitcoin's value or with many people holding it.</p>
+    <div id="mcCalc"></div>
+  </section>
+  <section class="glass card mc" id="check" aria-labelledby="check-h">
+    <div class="mk-head"><h2 class="h3" id="check-h">Check your miner</h2><span class="muted"><span class="dot live ok"></span> live</span></div>
+    <p class="muted mk-fine">Your shares, estimated hashrate, rewards accruing and next payout, straight from the blockchain. Only your public address is needed, never your recovery phrase.</p>
+    <form id="mchk" class="search" autocomplete="off">
+      <label class="sr-only" for="mchkAddr">Your Genoryn Krypton address</label>
+      <input id="mchkAddr" spellcheck="false" placeholder="Your address: gnrs1… or gnr1…" maxlength="5000">
+      <button class="btn btn-primary" type="submit">Check</button>
+    </form>
+    <div id="mchkOut" aria-live="polite"></div>
+  </section>
+  <div class="prose">
+    <h2>Paid by your share of the work</h2>
+    <p>Each block adds its 5 GNR and fees to a reward pool held by consensus. Every hash your miner computes is checked against a <b>share target</b> 32 times easier than the block target, so the network finds about 32 shares per block. Each share earns its miner an equal slice of the pool, whoever finds the block. A miner with 88 % of the hashrate earns about 88 %, one with 1 % about 1 %, and nobody needs a pool.</p>
+    <div class="table-wrap"><table class="data">
+      <thead><tr><th>Your hashrate (of the network)</th><th class="num">Shares per hour</th><th class="num">Expected GNR per day</th><th class="num">In dollars a day</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Hashrate">88 %</td><td data-label="Shares/hour" class="num">≈ 1,690</td><td data-label="GNR/day" class="num">≈ 6,336</td><td data-label="Dollars/day" class="num" data-usd-gnr="6336">—</td></tr>
+        <tr><td data-label="Hashrate">10 %</td><td data-label="Shares/hour" class="num">≈ 192</td><td data-label="GNR/day" class="num">≈ 720</td><td data-label="Dollars/day" class="num" data-usd-gnr="720">—</td></tr>
+        <tr><td data-label="Hashrate">1 %</td><td data-label="Shares/hour" class="num">≈ 19</td><td data-label="GNR/day" class="num">≈ 72</td><td data-label="Dollars/day" class="num" data-usd-gnr="72">—</td></tr>
+        <tr><td data-label="Hashrate">0.1 %</td><td data-label="Shares/hour" class="num">≈ 2</td><td data-label="GNR/day" class="num">≈ 7.2</td><td data-label="Dollars/day" class="num" data-usd-gnr="7.2">—</td></tr>
+      </tbody>
+    </table></div>
+    <p>Earnings accrue and are paid as one note every 360 blocks (about 6 hours), spendable 100 blocks later. Shares only count once they reach the network, so keep the miner online. The full rules are in <a href="https://github.com/genoryn/genoryn/blob/main/docs/spec/rewards.md">docs/spec/rewards.md</a>.</p>
+    <p class="muted" data-usd-note>Dollars at the market price, which comes from completed BTC ⇄ GNR swaps, at today's bitcoin price.</p>
+    <h2>What your mining is worth</h2>
+    <p><b>Today</b> a GNR is worth what people pay for it: the <a href="/exchange">market price</a>, which comes from the swaps they completed, weighed by the bitcoin that moved. The calculator above turns your GNR into dollars at that price.</p>
+    <p><b>Tomorrow</b> nobody knows the price, but one thing is certain: GNR gets harder to mine. Every block pays 5 GNR to all miners together, so the more computers join, the less each one gets; and every 2,100,000 blocks (about four years) the reward halves. With 28 computers one of them mines about 250 GNR a day; with 100,000 computers the same machine mines 0.07 GNR a day. That is the idea behind the calculator's first price model: <b>if a day of mining stays worth what it is worth today, one GNR becomes worth as many times more as it takes more work</b>. Someone who gets 1,000 GNR for $3 today would need about 3,500 times as much work for them among 100,000 miners.</p>
+    <p>The calculator also shows two other yardsticks: what GNR would be worth at a share of Bitcoin's value, and with a number of people each holding some dollars of it. There will never be more than 21,000,000 GNR. These are what-if numbers, not forecasts or advice.</p>
+    <h2>Why GPUs are faster</h2>
+    <p>Each hash reads 64 random 128-byte pairs from the dataset, so speed follows memory bandwidth. A desktop GPU has hundreds of GB/s, a CPU tens. CPUs remain useful on cloud servers and spare machines. The dataset grows slowly so that memory, not specialised logic, stays the bottleneck.</p>
+    <p>NVIDIA cards mine with CUDA from compute capability 6.0, the GTX 10 series, and newer. GTX 10 support is new in 1.0.69 and not yet tested on a real GTX 10 card. Older NVIDIA cards can mine with OpenCL, as AMD and Intel cards do. A card needs more than 2 GiB of free memory for the dataset.</p>
+    <h2>Fair from block one</h2>
+    <p>There is no premine and no early bonus. The mainnet genesis commits to the hash of Bitcoin block 974,438, the newest Bitcoin block at launch, so no Genoryn Krypton block could be mined before it. Difficulty retargets every block (LWMA, 90-block window) to keep 60-second blocks.</p>
+  </div>
+  <!--PREVIEW_STRIP-->
+</main>
+<!--FOOTER-->
+<script src="/assets/fx.js" data-base="/assets/" defer></script>
+<script src="/assets/value.js" defer></script>
+<script src="/assets/charts.js" defer></script>
+<script src="/site.js" defer></script>
+<script src="/miner-check.js" defer></script>
+</body>
+</html>

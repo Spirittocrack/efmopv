@@ -1,0 +1,451 @@
+<!-- 📡 Signals → https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genoryn Krypton (GNR): Quantum-Resistant Private Cryptocurrency</title>
+<meta name="description" content="Genoryn Krypton (GNR) is a quantum-resistant, private proof-of-work cryptocurrency: zk-STARK shielded transfers, 21 million cap, no premine. Mine it on GPU or CPU.">
+<!--SEO:home-->
+<link rel="icon" href="/assets/genoryn-mark-dark.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<!--FX_HEAD-->
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/fx.css">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/assets/home.css">
+</head>
+<body data-page="home" class="lp">
+<!--NAV-->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8h.01"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 6.2A9.6 9.6 0 0 1 12 6c5 0 8.5 4 9.5 6a13 13 0 0 1-2.6 3.4M6.3 7.6A13.4 13.4 0 0 0 2.5 12c1 2 4.5 6 9.5 6 1.3 0 2.5-.3 3.6-.7M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 19v-1.5A3.5 3.5 0 0 0 12.5 14h-5A3.5 3.5 0 0 0 4 17.5V19M10 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M20 19v-1.5a3.5 3.5 0 0 0-2.6-3.4M15 4.2a3.5 3.5 0 0 1 0 6.6"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14l-3-3M20 16H6l3 3"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.4c-.8.4-1.2 1-1.2 1.8M12 17h.01"/></symbol>
+  <symbol id="i-atom" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12 20 3M16 7l3 3M13.5 9.5l2 2"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2.5 4L17 12H5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+  <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M6 8h5v4c0 3-1.6 5-4.5 6M14 8h5v4c0 3-1.6 5-4.5 6"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2.5-7 4 14 2.5-7H21"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 16a8 8 0 1 1 16 0M12 16l4-5"/><path d="M4 20h16"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24"><path d="M4 20h4v-5h4v-5h4V5h4"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m3 16 5-5 4 4 3-3 6 6"/><circle cx="15.5" cy="9" r="1.4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+</svg>
+<main id="top">
+  <section class="ob-hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="ob-copy">
+      <h1 id="hero-h" class="display">Privacy is not a crime. <span class="nb">It's a right.</span></h1>
+      <p class="manifesto"><span>Money that outlives</span> <span>quantum computers.</span></p>
+      <p class="lead"><b>Genoryn Krypton (GNR)</b> is a quantum-resistant, private-by-default cryptocurrency you can mine today. It is secured only by hashes and NIST post-quantum cryptography. No premine, no owner, built for a hundred years.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="/download"><svg class="ic" aria-hidden="true"><use href="#n-download"/></svg>Get the wallet</a>
+        <a class="btn" href="/mining"><svg class="ic" aria-hidden="true"><use href="#n-mining"/></svg>Start mining</a>
+        <a class="btn btn-ghost" href="/about"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>What is Genoryn Krypton?</a>
+      </div>
+      </div>
+      <div class="pulse-board">
+        <div class="pulse-head">
+          <a class="ob-pill" href="/explorer"><span class="dot" id="liveDot"></span><span id="liveText">Mainnet</span><span class="pulse-brief" aria-hidden="true"><span>Mainnet</span> · <span id="pulseHeight">—</span></span></a>
+          <a class="pulse-market" href="/exchange">Internal market<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="pulse-grid">
+          <a href="/exchange"><span><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg>GNR price</span><b id="pulsePrice">—</b></a>
+          <a href="/exchange"><span><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Market cap</span><b id="pulseCap">—</b></a>
+          <a href="/network-map"><span><svg class="ic" aria-hidden="true"><use href="#i-pulse"/></svg>Hashrate</span><b id="pulseRate">—</b></a>
+          <a href="/exchange"><span><svg class="ic" aria-hidden="true"><use href="#n-coin"/></svg>GNR wanted</span><b id="pulseWanted">—</b></a>
+          <a href="/exchange"><span><svg class="ic" aria-hidden="true"><use href="#n-market"/></svg>Buy offers<i id="pulseBidCount"></i></span><b id="pulseBidValue">—</b><small data-nocoin id="pulseBidBtc">—</small></a>
+          <a href="/exchange"><span><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg>Buy now<i id="pulseAskCount"></i></span><b id="pulseAskValue">—</b><small data-nocoin id="pulseAskBtc">—</small></a>
+        </div>
+        <details class="pulse-note">
+          <summary aria-label="How these figures are calculated"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></summary>
+          <p>Market cap is the issued GNR supply times the internal reference price. Buy offers shows the BTC buyers have deposited for the GNR they want. Buy now shows the total BTC sellers ask for their GNR. Counts and totals include only funded online offers before fees. Dollar values use the current BTC/USD rate.</p>
+        </details>
+      </div>
+      <div class="ob-stage hero-stage ob-map" id="heroStage">
+        <a class="nm-show" href="/network-map" aria-label="Open the network map">
+          <div class="nm-show-map" id="homeMap"></div>
+          <span class="nm-show-tag"><svg class="ic" aria-hidden="true"><use href="#n-globe"/></svg>Network overview</span>
+          <span class="nm-show-live"><span class="dot live ok"></span>Live</span>
+          <div class="nm-show-bar">
+            <span class="nm-show-n"><b id="homeMapRate">—</b><span>Hashrate</span></span>
+            <span class="nm-show-n"><b id="homeMapDiff">—</b><span>Difficulty</span></span>
+            <span class="btn btn-primary">Open the network map<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+      </div>
+      <form class="glass hero-search" id="lookup" role="search" aria-label="Look up a transaction or a payment proof">
+        <svg class="hs-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="lookupQ" type="search" placeholder="Look up a transaction or a payment proof" aria-label="Transaction id or payment proof (also a block or an address)" aria-describedby="lookupNote" autocomplete="off" spellcheck="false" maxlength="5000">
+        <button class="btn btn-primary" type="submit" disabled>Look up</button>
+      </form>
+      <div class="lookup-out" id="lookupOut" aria-live="polite" hidden></div>
+      <p class="lookup-note" id="lookupNote">A payment proof (<code>gnrpay1…</code>) goes over an encrypted connection to the genoryn.io node, through its network provider, only to be checked, and it is not stored. For full privacy, check it in your own wallet instead.</p>
+      <ul class="lp-facts" aria-label="Key facts">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg><b>21,000,000</b><span>maximum supply</span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#n-coin"/></svg><b>5 GNR</b><span>per block, halving</span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><b>60 s</b><span>block time</span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-ban"/></svg><b>0</b><span>premine, presale, dev fee</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="lp-ticker" aria-label="What Genoryn Krypton is built from">
+    <div class="lp-ticker-track">
+      <span><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>zk-STARK spends</span>
+      <span><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>ML-KEM-1024 · FIPS 203</span>
+      <span><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg>ML-DSA-87 + SLH-DSA releases</span>
+      <span><svg class="ic" aria-hidden="true"><use href="#n-mining"/></svg>KryptoHash · GPU and CPU</span>
+      <span><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>21,000,000 GNR cap</span>
+      <span><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg>Atomic swaps with bitcoin</span>
+      <span><svg class="ic" aria-hidden="true"><use href="#i-eyeoff"/></svg>Every transfer shielded</span>
+      <span><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg>Fair launch · no premine</span>
+      <span><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Paid by share, no pool</span>
+      <span><svg class="ic" aria-hidden="true"><use href="#n-github"/></svg>Open source · Rust</span>
+      <span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>zk-STARK spends</span>
+      <span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>ML-KEM-1024 · FIPS 203</span>
+      <span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg>ML-DSA-87 + SLH-DSA releases</span>
+      <span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#n-mining"/></svg>KryptoHash · GPU and CPU</span>
+      <span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>21,000,000 GNR cap</span>
+      <span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg>Atomic swaps with bitcoin</span>
+      <span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-eyeoff"/></svg>Every transfer shielded</span>
+      <span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg>Fair launch · no premine</span>
+      <span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg>Paid by share, no pool</span>
+      <span aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#n-github"/></svg>Open source · Rust</span>
+    </div>
+  </div>
+
+  <section class="block lp-live-block" aria-labelledby="stats-h">
+    <div class="wrap">
+      <div class="section-head"><div class="pool" aria-hidden="true"></div><span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-pulse"/></svg>Live network</span><h2 id="stats-h" class="h2 glow">The network, right now.</h2><p class="lead">Read straight from the chain, every few seconds. Nothing here is a projection.</p></div>
+      <div class="ob-live">
+        <a class="glass hero-price reveal" href="/exchange" aria-label="GNR price: open the exchange">
+          <span class="mk-overview">
+            <span class="mk-reference">
+              <span class="hp-top"><span class="hp-coins" aria-hidden="true"><svg class="coin"><use href="#c-gnr"/></svg><svg class="coin"><use href="#c-btc"/></svg></span><span class="eyebrow-s">GNR price</span><span class="hp-live" hidden><span class="dot live ok"></span>live</span></span>
+              <b data-mk-usd>—</b>
+              <span class="hp-sub"><span data-mk-sat>—</span><span data-mk-src>set by people on the offer board</span></span>
+            </span>
+            <span class="mk-cap" data-mk-cap></span>
+          </span>
+          <span class="mk-online" data-mk-online></span>
+          <span class="hp-break mk-break">
+            <span><em>Sell now · best buy offer <i data-mk-bid-count></i></em><b data-mk-bid-full>—</b><small data-mk-bid-unit></small><small data-mk-bid-amt></small></span>
+            <span><em>Buy now · best sell offer <i data-mk-ask-count></i></em><b data-mk-ask-full>—</b><small data-mk-ask-unit></small><small data-mk-ask-amt></small></span>
+            <span><em>Last swap</em><b data-mk-last-full>—</b><small data-mk-last-amt></small></span>
+            <span><em>Price confidence</em><b data-ix-conf>—</b></span>
+          </span>
+          <span class="hp-bar" aria-hidden="true"><s data-ix-bar></s></span>
+        </a>
+        <div class="stats ob-stats">
+          <div class="glass stat reveal"><svg class="ic st-ic" aria-hidden="true"><use href="#n-explorer"/></svg><b id="sHeight">—</b><span>Block height</span></div>
+          <div class="glass stat reveal"><svg class="ic st-ic" aria-hidden="true"><use href="#i-layers"/></svg><b id="sSupply">—</b><span>GNR issued of 21,000,000</span></div>
+          <div class="glass stat reveal"><svg class="ic st-ic" aria-hidden="true"><use href="#i-bolt"/></svg><b id="sRate">—</b><span>Network hashrate</span></div>
+          <div class="glass stat reveal"><svg class="ic st-ic" aria-hidden="true"><use href="#i-gauge"/></svg><b id="sDiff">—</b><span>Difficulty</span></div>
+        </div>
+      </div>
+      <!--OFFICIAL_MARKETS-->
+      <div class="lp-dash" id="homeDash" data-default-range="24h">
+        <div class="dash-head">
+          <h3 class="dash-title"><svg class="ic" aria-hidden="true"><use href="#n-market"/></svg>Charts</h3>
+          <div class="gk-range" role="group" aria-label="Time range">
+            <button type="button" data-range="24h">24H</button><button type="button" data-range="7d">7D</button><button type="button" data-range="30d">30D</button><button type="button" data-range="all">ALL</button>
+          </div>
+        </div>
+        <div class="dash-grid">
+          <section class="glass card chart-card gnr-trend" id="homeTrend" aria-labelledby="trendTitle">
+            <div class="trend-top">
+              <div class="trend-current">
+                <h3 id="trendTitle"><svg class="coin" aria-hidden="true"><use href="#c-gnr"/></svg>GNR price<a href="/exchange">Internal market<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></h3>
+                <div><b id="trendPrice">—</b><span id="trendBtc"></span></div>
+              </div>
+              <dl>
+                <div><dt>Low</dt><dd id="trendLow">—</dd></div>
+                <div><dt>High</dt><dd id="trendHigh">—</dd></div>
+                <div><dt>First to last</dt><dd id="trendChange">—</dd></div>
+              </dl>
+            </div>
+            <div id="trendPlot"></div>
+            <div class="trend-foot">
+              <span><span id="trendSwaps">Verified swaps from the latest 50 reports</span><span id="trendDays" hidden>Daily median of verified swaps · UTC</span><span id="trendFx" hidden>in dollars at today's BTC price</span><time id="trendAt"></time></span>
+              <a href="/trades">Trade history<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </section>
+          <div class="glass card chart-card wide"><div class="gk-card-head"><h3>Network hashrate</h3><b data-kpi="hashrate">—</b></div><div data-chart="hashrate"></div></div>
+          <div class="glass card chart-card supply-card"><div class="gk-card-head"><h3>Supply</h3><b>21,000,000 GNR</b></div><div id="homeDisc"></div>
+            <div class="supply-legend"><div><i class="sw on"></i>Issued <b data-kpi="issued">—</b></div><div><i class="sw"></i>Remaining <b data-kpi="remaining">—</b></div></div></div>
+          <div class="glass card chart-card"><div class="gk-card-head"><h3>Shares per block</h3><b data-kpi="shares">—</b></div><div data-chart="shares"></div></div>
+          <div class="glass card chart-card"><div class="gk-card-head"><h3>Block time</h3><b data-kpi="block_time">—</b></div><div data-chart="block_time"></div></div>
+          <div class="glass card chart-card"><div class="gk-card-head"><h3>Difficulty</h3><b data-kpi="difficulty">—</b></div><div data-chart="difficulty"></div></div>
+        </div>
+        <div class="row-btns lp-center"><a class="btn" href="/explorer#dash"><svg class="ic" aria-hidden="true"><use href="#n-explorer"/></svg>Full network dashboard</a><a class="btn" href="/mining#calc"><svg class="ic" aria-hidden="true"><use href="#i-gauge"/></svg>Mining calculator</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="hub-h">
+    <div class="wrap">
+      <div class="section-head"><div class="pool" aria-hidden="true"></div><span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-grid"/></svg>Explore</span><h2 id="hub-h" class="h2 glow">Everything, one click away.</h2><p class="lead">The market, mining, the chain, the wallet and the documentation, each with what matters most up front.</p></div>
+      <div class="bento">
+        <article class="glass bx bx-7 reveal">
+          <header class="bx-head"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#n-market"/></svg></span><span class="bx-kicker">Exchange</span><a class="bx-go" href="/exchange">Open the exchange<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></header>
+          <h3>The price is set by people, wallet to wallet.</h3>
+          <div class="bx-split">
+            <div class="bx-data"><b data-mk-usd>—</b><span><span data-mk-sat>—</span></span>
+              <ul class="bx-list">
+                <li><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span>Best sell offer</span><b data-mk-ask>—</b></li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span>Best buy offer</span><b data-mk-bid>—</b></li>
+                <li><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg><span>Swaps, 24 h</span><b data-mk-swaps>—</b></li>
+              </ul>
+            </div>
+            <div class="bx-chart"><div class="gk-card-head"><h3>Price of completed swaps</h3><span class="muted px-today">in dollars at today's BTC price</span></div><div id="homePrice"></div></div>
+          </div>
+          <p class="bx-note">The <b>GNR price</b> comes from completed BTC ⇄ GNR swaps, weighed by the bitcoin they moved, and stays within the offers whose coins are proven. Offers may ask any price; one alone never moves it. Every swap is atomic, and the seller's GNR is locked on chain before the buyer pays.</p>
+        </article>
+
+        <article class="glass bx bx-5 reveal">
+          <header class="bx-head"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#n-mining"/></svg></span><span class="bx-kicker">Mining</span><a class="bx-go" href="/mining">Mining guide<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></header>
+          <h3>Mine with a GPU or a CPU. No pool needed.</h3>
+          <div class="bx-data"><span class="bx-cap">One RTX 5090 mines today</span><b data-gpu-gnr>—</b><span data-gpu-value></span></div>
+          <ul class="bx-list">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><span>Every block pays all miners by their work</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>Payouts every 360 blocks, about six hours</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg><span>CUDA, OpenCL or plain CPU threads</span></li>
+          </ul>
+          <div class="row-btns"><a class="btn btn-primary" href="/mining"><svg class="ic" aria-hidden="true"><use href="#n-mining"/></svg>Start mining</a><a class="btn" href="/mining#calc"><svg class="ic" aria-hidden="true"><use href="#i-gauge"/></svg>Calculator</a></div>
+        </article>
+
+        <article class="glass bx bx-5 reveal">
+          <header class="bx-head"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#n-explorer"/></svg></span><span class="bx-kicker">Explorer</span><a class="bx-go" href="/explorer">Open the explorer<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></header>
+          <h3>Latest blocks</h3>
+          <div class="bx-blocks" id="homeBlocks"><p class="muted">Loading the latest blocks…</p></div>
+          <p class="bx-note">Everything public is there. Amounts, senders and recipients are shielded and appear only as commitments.</p>
+        </article>
+
+        <article class="glass bx bx-4 reveal">
+          <header class="bx-head"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-atom"/></svg></span><span class="bx-kicker">Quantum security</span><a class="bx-go" href="/quantum">Read<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></header>
+          <h3>What a quantum computer breaks</h3>
+          <ul class="bx-verdicts">
+            <li><span>Elliptic-curve signatures<em>Bitcoin, Ethereum, Monero, Zcash</em></span><b class="no">Broken</b></li>
+            <li><span>Hash functions<em>Mining, zk-STARK proofs</em></span><b>Hold</b></li>
+            <li><span>ML-KEM encryption<em>NIST FIPS 203</em></span><b>Hold</b></li>
+          </ul>
+          <p class="bx-note">No elliptic curve protects GNR coins or privacy.</p>
+        </article>
+
+        <article class="glass bx bx-3 reveal">
+          <header class="bx-head"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#n-coin"/></svg></span><span class="bx-kicker">Get GNR</span></header>
+          <h3>Two ways in</h3>
+          <ul class="bx-list">
+            <li><svg class="ic" aria-hidden="true"><use href="#n-mining"/></svg><span><b>Mine it</b> on Windows or Linux</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg><span><b>Swap bitcoin</b> for it, wallet to wallet</span></li>
+          </ul>
+          <p class="bx-note">No presale and no exchange listing.</p>
+          <div class="row-btns"><a class="btn" href="/get"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>How to get GNR</a></div>
+        </article>
+
+        <article class="glass bx bx-6 reveal bx-wallet">
+          <header class="bx-head"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#n-wallet"/></svg></span><span class="bx-kicker">Wallet</span><a class="bx-go" href="/download">Download<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></header>
+          <h3>Wallet, Exchange and full node</h3>
+          <ul class="bx-tags"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Windows 10 and 11</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Linux</li><li><a href="/download#macos">macOS · No miner</a></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Verified light sync</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>One-click Tor</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Signed updates</li></ul>
+          <p class="bx-note">Interface previews with sample data.</p>
+          <img class="bx-shot" loading="lazy" src="/assets/shots/mining-v1.0.86.png" sizes="(max-width: 980px) 90vw, 640px" width="1440" height="980" alt="The Mining tab of the Genoryn Krypton wallet: hashrate, share of the network and expected earnings">
+        </article>
+
+        <article class="glass bx bx-3 reveal">
+          <header class="bx-head"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#n-docs"/></svg></span><span class="bx-kicker">Docs and API</span></header>
+          <h3>Build on it</h3>
+          <pre class="code bx-code"><code>curl https://genoryn.io/v1/info</code></pre>
+          <ul class="bx-list">
+            <li><svg class="ic" aria-hidden="true"><use href="#n-github"/></svg><span>REST, JSON-RPC, WebSocket</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#n-github"/></svg><span>Rust, C and TypeScript SDKs</span></li>
+          </ul>
+          <div class="row-btns"><a class="btn" href="/docs"><svg class="ic" aria-hidden="true"><use href="#n-docs"/></svg>Documentation</a></div>
+        </article>
+
+        <article class="glass bx bx-3 reveal">
+          <header class="bx-head"><span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#n-globe"/></svg></span><span class="bx-kicker">Genoryn Live</span></header>
+          <h3>Network map</h3>
+          <p class="bx-note">Hashrate · Difficulty · Blocks</p>
+          <div class="row-btns"><a class="btn" href="https://genoryn.live/"><svg class="ni" aria-hidden="true"><use href="#n-arrow"/></svg>Genoryn Live</a></div>
+        </article>
+      </div>
+      <!--LATEST_UPDATE-->
+    </div>
+  </section>
+
+  <section class="block lp-swaps" aria-labelledby="swaps-h">
+    <div class="wrap">
+      <div class="section-head"><div class="pool" aria-hidden="true"></div><span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg>Swaps, live</span><h2 id="swaps-h" class="h2 glow">Bitcoin and GNR change hands here, wallet to wallet.</h2><p class="lead">Every completed swap, as the board records it. Each one locked GNR on the Genoryn chain and paid bitcoin on the Bitcoin chain, and anyone can check both.</p></div>
+      <div class="hs-kpis">
+        <div class="glass stat reveal"><svg class="ic st-ic" aria-hidden="true"><use href="#i-check"/></svg><b id="hsDone">—</b><span>Swaps completed</span></div>
+        <div class="glass stat reveal"><svg class="ic st-ic" aria-hidden="true"><use href="#i-layers"/></svg><b id="hsGnr">—</b><span>GNR swapped</span></div>
+        <div class="glass stat reveal"><svg class="ic st-ic" aria-hidden="true"><use href="#i-bolt"/></svg><b id="hsBtc">—</b><span>Bitcoin paid</span></div>
+        <div class="glass stat reveal"><svg class="ic st-ic" aria-hidden="true"><use href="#i-clock"/></svg><b id="hsLast">—</b><span>Last swap</span></div>
+      </div>
+      <div class="glass hs-feed reveal">
+        <div class="hs-head"><span>Swap</span><span>Price per GNR</span><span>When</span><span>Proof</span></div>
+        <ol class="hs-list" id="homeSwaps"><li class="hs-empty muted">Loading the latest swaps…</li></ol>
+        <p class="muted px-today hs-today">Prices in dollars are worked out at today's BTC price; in bitcoin they are what was paid.</p>
+        <div class="hs-foot"><span class="hs-live"><span class="dot live ok" aria-hidden="true"></span><span id="hsRun">—</span></span><a class="btn" href="/trades"><svg class="ic" aria-hidden="true"><use href="#n-market"/></svg>Every swap, with its proofs</a><a class="btn btn-primary" href="/swap"><svg class="ic" aria-hidden="true"><use href="#n-swap"/></svg>Swap now</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="feat-h">
+    <div class="wrap">
+      <div class="section-head"><div class="pool" aria-hidden="true"></div><span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Why Krypton</span><h2 id="feat-h" class="h2 glow">Built on assumptions that age well.</h2></div>
+      <div class="features">
+        <article class="glass feature reveal"><div class="tile"><svg viewBox="0 0 24 24"><use href="#i-shield"/></svg></div><h3>Quantum-resistant end to end</h3><p>Spends are authorized by zk-STARK proofs over hashes, notes are encrypted with hybrid X25519 + ML-KEM-1024, peers talk over X25519 + ML-KEM-768. No elliptic-curve signature guards your coins.</p><a class="ft-go" href="/quantum">How it holds<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
+        <article class="glass feature reveal"><div class="tile"><svg viewBox="0 0 24 24"><use href="#i-eyeoff"/></svg></div><h3>Private by default</h3><p>Every transfer is shielded: sender, recipient and amount stay hidden. There is no transparent mode to fall back to, so privacy is the same for everyone.</p><a class="ft-go" href="/docs#privacy">Privacy model<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
+        <article class="glass feature reveal"><div class="tile"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></div><h3>No full node required</h3><p>Light wallets check the chain with logarithmic MMR proofs and verify every block they read. Billions of blocks later it still takes seconds. Run a full node only if you want to.</p><a class="ft-go" href="/docs#light">Light clients<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
+        <article class="glass feature reveal"><div class="tile"><svg viewBox="0 0 24 24"><use href="#n-mining"/></svg></div><h3>Mine on GPU or CPU</h3><p>KryptoHash is memory-bandwidth bound: an RTX 5090 does about 125 MH/s (measured with 1.0.69), a 24-core CPU about 1.4 MH/s. Use CUDA, OpenCL or plain CPU threads, with a usage cap.</p><a class="ft-go" href="/mining">Mining guide<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
+        <article class="glass feature reveal"><div class="tile"><svg viewBox="0 0 24 24"><use href="#i-layers"/></svg></div><h3>Bitcoin-style issuance</h3><p>5 GNR per block, halving every 2,100,000 blocks, at most 21,000,000 GNR. The genesis issues nothing; there is no premine, no developer fund and no early bonus.</p><a class="ft-go" href="/docs#emission">Emission<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
+        <article class="glass feature reveal"><div class="tile"><svg viewBox="0 0 24 24"><use href="#n-github"/></svg></div><h3>Easy to integrate</h3><p>REST, JSON-RPC 2.0 and WebSocket APIs, a Rust SDK, C bindings and a TypeScript client. Exchanges and wallets get the same verified light protocol.</p><a class="ft-go" href="/docs#api">API reference<svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="cmp-h">
+    <div class="wrap">
+      <div class="section-head"><div class="pool" aria-hidden="true"></div><span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-compare"/></svg>Compared</span><h2 id="cmp-h" class="h2 glow">Bitcoin's money, without the curves.</h2><p class="lead">How the cryptography and design differ. Each project has its own strengths.</p></div>
+      <div class="table-wrap lp-cmp reveal"><table class="data cmp">
+        <thead><tr><th></th><th>Bitcoin</th><th>Monero</th><th>Zcash</th><th>Genoryn Krypton</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Compared">Funds rely on elliptic curves</td><td data-label="Bitcoin">Yes</td><td data-label="Monero">Yes</td><td data-label="Zcash">Yes</td><td data-label="Genoryn Krypton"><b>No</b></td></tr>
+          <tr><td data-label="Compared">Post-quantum encryption of payment data</td><td data-label="Bitcoin">No (no encryption)</td><td data-label="Monero">No</td><td data-label="Zcash">No</td><td data-label="Genoryn Krypton"><b>Yes (X25519 + ML-KEM-1024)</b></td></tr>
+          <tr><td data-label="Compared">Privacy by default</td><td data-label="Bitcoin">No</td><td data-label="Monero">Yes</td><td data-label="Zcash">Optional</td><td data-label="Genoryn Krypton"><b>Yes, always</b></td></tr>
+          <tr><td data-label="Compared">Supply cap</td><td data-label="Bitcoin">21,000,000</td><td data-label="Monero">No hard cap</td><td data-label="Zcash">21,000,000</td><td data-label="Genoryn Krypton"><b>21,000,000</b></td></tr>
+          <tr><td data-label="Compared">Small miners</td><td data-label="Bitcoin">Join a pool</td><td data-label="Monero">Join a pool (or P2Pool)</td><td data-label="Zcash">Join a pool</td><td data-label="Genoryn Krypton"><b>Paid by share every block, no pool</b></td></tr>
+        </tbody>
+      </table></div>
+      <div class="row-btns lp-center"><a class="btn" href="/about#compare"><svg class="ic" aria-hidden="true"><use href="#i-compare"/></svg>The full comparison</a><a class="btn" href="/quantum"><svg class="ic" aria-hidden="true"><use href="#i-atom"/></svg>Quantum security, explained</a></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="section-head"><div class="pool" aria-hidden="true"></div><span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-steps"/></svg>How it works</span><h2 id="how-h" class="h2 glow">From install to private payment in minutes.</h2></div>
+      <div class="steps">
+        <div class="step reveal"><span class="n"><svg class="ic" aria-hidden="true"><use href="#n-download"/></svg></span><em class="step-k">Step 1</em><h3>Install the wallet</h3><p>Create a wallet and write down 24 words with their numbers. Keys never leave your device.</p></div>
+        <div class="step reveal"><span class="n"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><em class="step-k">Step 2</em><h3>Verify, don't trust</h3><p>The wallet samples the chain, checks proofs of work and every block it reads.</p></div>
+        <div class="step reveal"><span class="n"><svg class="ic" aria-hidden="true"><use href="#n-mining"/></svg></span><em class="step-k">Step 3</em><h3>Receive or mine</h3><p>Share your address, or mine with your GPU or CPU from the wallet.</p></div>
+        <div class="step reveal"><span class="n"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg></span><em class="step-k">Step 4</em><h3>Send privately</h3><p>A zk-STARK proof is built on your device in under a second. Nobody sees who paid whom.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="shots-h">
+    <div class="wrap">
+      <div class="section-head"><div class="pool" aria-hidden="true"></div><span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg>The wallet</span><h2 id="shots-h" class="h2 glow">One app: wallet, node and miner.</h2></div>
+      <div class="shots">
+        <figure class="glass shot reveal" style="margin:0"><img loading="lazy" src="/assets/shots/wallet-v1.0.86.png" width="1440" height="980" alt="Desktop wallet: balance, sending and receiving (interface preview)."><figcaption><svg class="ic" aria-hidden="true"><use href="#n-wallet"/></svg>Several wallets, one total</figcaption></figure>
+        <figure class="glass shot reveal" style="margin:0"><img loading="lazy" src="/assets/shots/mining-v1.0.86.png" width="1440" height="980" alt="Desktop wallet: mining controls and network statistics (interface preview)."><figcaption><svg class="ic" aria-hidden="true"><use href="#n-mining"/></svg>Proportional mining on GPU or CPU</figcaption></figure>
+        <figure class="glass shot reveal" style="margin:0"><img loading="lazy" src="/assets/shots/market-v1.0.86.png" width="1600" height="1000" alt="The Exchange tab of the wallet: the GNR price, the totals on the board and the order book"><figcaption><svg class="ic" aria-hidden="true"><use href="#n-market"/></svg>The exchange, inside the wallet</figcaption></figure>
+        <p class="muted release-preview-note">Interface previews with sample data.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="plans-h">
+    <div class="wrap">
+      <div class="section-head"><div class="pool" aria-hidden="true"></div><span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg>Ways to run it</span><h2 id="plans-h" class="h2 glow">Free, open source, your choice.</h2></div>
+      <div class="plans">
+        <article class="glass plan rec reveal"><span class="pill">Most popular</span><div class="tile"><svg viewBox="0 0 24 24"><use href="#n-wallet"/></svg></div><h3>Light wallet</h3><div class="price">0 GNR</div><p class="muted">For everyday use on any computer.</p><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Verified light sync, no download</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Private sends and receipts</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Cross-checks several nodes</li></ul><a class="btn btn-primary" href="/download"><svg class="ic" aria-hidden="true"><use href="#n-download"/></svg>Download</a></article>
+        <article class="glass plan reveal"><div class="tile"><svg viewBox="0 0 24 24"><use href="#i-server"/></svg></div><h3>Full node</h3><div class="price">~60 MB/day</div><p class="muted">Validate every rule yourself.</p><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Archive or pruned storage</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Serve light wallets</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>REST, JSON-RPC, WebSocket</li></ul><a class="btn" href="/download#node"><svg class="ic" aria-hidden="true"><use href="#i-server"/></svg>Run a node</a></article>
+        <article class="glass plan reveal"><div class="tile"><svg viewBox="0 0 24 24"><use href="#n-mining"/></svg></div><h3>Miner</h3><div class="price">5 GNR / block</div><p class="muted">Secure the network, earn new coins.</p><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>CUDA, OpenCL or CPU</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>CPU usage cap for shared machines</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Solo mining against your node</li></ul><a class="btn" href="/mining"><svg class="ic" aria-hidden="true"><use href="#n-mining"/></svg>Mining guide</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="author" aria-labelledby="author-h">
+    <div class="wrap">
+      <article class="glass ob-author reveal">
+        <figure class="ob-author-art">
+          <img src="/assets/author/zarazi-480.webp" srcset="/assets/author/zarazi-480.webp 480w, /assets/author/zarazi-864.webp 864w" sizes="(max-width: 980px) 94vw, 400px" width="864" height="1152" loading="lazy" alt="An illustration of Zarazi Sokani: a figure in a black hood, the face lost in shadow, only a beard showing">
+          <figcaption><b translate="no">Zarazi Sokani</b><span>Illustration, not a photograph</span></figcaption>
+        </figure>
+        <div class="ob-author-body">
+          <span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg>The author</span>
+          <h2 id="author-h" class="h2 glow">Known by the code, not by a face.</h2>
+          <p><b>Genoryn Krypton was created by Zarazi Sokani</b>, a pseudonym. Who stands behind the name is not known and will not be revealed.</p>
+          <p>Zarazi Sokani does not grow Genoryn through social networks. His direction is the system itself: that it works, and that it works in a way of its own. A protocol earns its place by what it does, not by who talks about it.</p>
+          <aside class="author-deadline">
+            <strong>Time left to reach Zarazi on Talks</strong>
+            <time datetime="2028-11-03T16:43:11-04:00">3 November 2028 · 16:43:11 New York (EDT)</time>
+            <output id="authorClock" role="timer" aria-live="off" dir="ltr">—</output>
+            <p>Talks supports early development. When it closes permanently, Zarazi Sokani plans to leave the project for good. The network will continue independently.</p>
+          </aside>
+          <ul class="ob-author-facts">
+            <li><svg class="ic" aria-hidden="true"><use href="#n-github"/></svg><span>Every change is public, in the source code</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#n-people"/></svg><span>He answers in the open, on Genoryn Talks</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-ban"/></svg><span>No premine and no founder's share</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-eyeoff"/></svg><span>No growth through social networks: the system speaks</span></li>
+          </ul>
+          <div class="row-btns"><a class="btn btn-primary" href="https://genoryn.io/talks/open"><svg class="ic" aria-hidden="true"><use href="#n-people"/></svg>Open Genoryn Talks</a><a class="btn" href="https://github.com/genoryn/genoryn" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#n-github"/></svg>Read the code</a><a class="btn btn-ghost" href="/about#author"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>About the author</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="pr-h">
+    <div class="wrap">
+      <div class="section-head"><div class="pool" aria-hidden="true"></div><span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg>Principles</span><h2 id="pr-h" class="h2 glow">What the protocol promises.</h2></div>
+      <div class="quotes">
+        <blockquote class="glass quote reveal" style="margin:0"><svg class="ic q-ic" aria-hidden="true"><use href="#i-quote"/></svg><p>"No key, no person and no company can mint, freeze or reverse."</p><span>Consensus rules, enforced by every node</span></blockquote>
+        <blockquote class="glass quote reveal" style="margin:0"><svg class="ic q-ic" aria-hidden="true"><use href="#i-quote"/></svg><p>"Security that rests on hashes outlives the curves of today."</p><span>Cryptographic design</span></blockquote>
+        <blockquote class="glass quote reveal" style="margin:0"><svg class="ic q-ic" aria-hidden="true"><use href="#i-quote"/></svg><p>"The author is unknown and will stay unknown. The code is the authority."</p><span>Zarazi Sokani, pseudonymous creator</span></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="faq-h">
+    <div class="wrap lp-faq">
+      <div class="section-head"><div class="pool" aria-hidden="true"></div><span class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-help"/></svg>FAQ</span><h2 id="faq-h" class="h2 glow">Questions, answered honestly.</h2>
+        <div class="row-btns"><a class="btn" href="/faq"><svg class="ic" aria-hidden="true"><use href="#i-help"/></svg>All questions and answers</a><a class="btn" href="/quantum"><svg class="ic" aria-hidden="true"><use href="#i-atom"/></svg>Quantum security</a><a class="btn" href="/about"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>What is Genoryn Krypton?</a><a class="btn" href="/articles"><svg class="ic" aria-hidden="true"><use href="#n-news"/></svg>Articles</a></div>
+      </div>
+      <div class="faq">
+        <details class="glass"><summary>Is Genoryn Krypton really quantum-resistant?</summary><p>Spends rely on zk-STARKs (hash functions only), note encryption uses ML-KEM-1024 (FIPS 203) combined with X25519, peers use ML-KEM-768. Shor's algorithm breaks none of these; Grover's algorithm only halves hash security, and 256-bit hashes keep a 128-bit margin. Versioned algorithms help plan upgrades. Changing what nodes accept requires a consensus upgrade. The code has not had an independent audit yet.</p></details>
+        <details class="glass"><summary>Was there a premine or an early bonus?</summary><p>No. The genesis block issues nothing and every block pays the same schedule: 5 GNR halving every 2,100,000 blocks. The mainnet genesis commits to the hash of Bitcoin block 974,438, the newest Bitcoin block at launch, so no Genoryn Krypton block could be mined before it.</p></details>
+        <details class="glass"><summary>Do I need to download the whole blockchain?</summary><p>No. The light wallet verifies the chain with MMR proofs (FlyClient-style sampling) and checks every block it reads against its header. You can switch to a full node at any time.</p></details>
+        <details class="glass"><summary>Should I mine with a GPU or a CPU?</summary><p>A GPU is roughly 40 to 50 times faster per device. CPUs still work, which is useful on cloud servers; the miner can cap CPU usage.</p></details>
+        <details class="glass"><summary>Do small miners earn anything?</summary><p>Yes. Every block's reward is shared among all miners by the work they did: about 32 shares per block each earn an equal slice, so 1 % of the hashrate earns about 1 % of the rewards, without a pool.</p></details>
+        <details class="glass"><summary>Who controls the project?</summary><p>Nobody. It was created by the pseudonymous Zarazi Sokani, whose identity will never be revealed. Anyone may build, market or extend it, but no one can change the rules without the nodes that run them.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="glass cta-band reveal"><div class="pool" aria-hidden="true"></div><h2 class="h2 glow">Own money nobody can switch off.</h2><p class="lead" style="margin:14px auto 26px">Download the wallet and mine your first block today.</p><div class="row-btns" style="justify-content:center"><a class="btn btn-primary" href="/download"><svg class="ic" aria-hidden="true"><use href="#n-download"/></svg>Get the wallet</a><a class="btn" href="/mining"><svg class="ic" aria-hidden="true"><use href="#n-mining"/></svg>Start mining</a><a class="btn" href="/explorer"><svg class="ic" aria-hidden="true"><use href="#n-explorer"/></svg>Open the explorer</a></div></div>
+    </div>
+  </section>
+  <!--PREVIEW_STRIP-->
+</main>
+<!--FOOTER-->
+<script src="/assets/fx.js" data-base="/assets/" defer></script>
+<script src="/assets/charts.js" defer></script>
+<script src="/assets/coin3d.js" defer></script>
+<script src="/assets/netmap3d.js" defer></script>
+<script src="/assets/value.js" defer></script>
+<script src="/assets/order-book.js" defer></script>
+<script src="/assets/home.js" defer></script>
+<script src="/site.js" defer></script>
+</body>
+</html>

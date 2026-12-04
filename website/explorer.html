@@ -1,0 +1,62 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genoryn Krypton Explorer: GNR Blocks, Supply and Hashrate</title>
+<meta name="description" content="Genoryn Krypton block explorer: live blocks, transactions, supply, hashrate and miners. Shielded transfers reveal no amounts or addresses.">
+<!--SEO:explorer-->
+<link rel="icon" href="/assets/genoryn-mark-dark.svg" type="image/svg+xml">
+<!--FX_HEAD-->
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/fx.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body data-page="explorer">
+<!--NAV-->
+<main id="top" class="wrap">
+  <div class="page-head">
+    <span class="eyebrow"><span class="dot live ok" id="liveDot"></span> Live explorer</span>
+    <h1 class="h2 glow">Explorer</h1>
+    <p class="lead">Everything public is here. Amounts, senders and recipients of transfers are shielded and appear only as commitments and nullifiers.</p>
+    <form class="search" data-act="search" role="search" style="margin-top:22px">
+      <label for="q" class="sr-only">Search by height, block hash, transaction id, nullifier, address or payment proof</label>
+      <input id="q" placeholder="Block, hash, transaction, address (gnr1… / gnrs1…) or payment proof" autocomplete="off" spellcheck="false">
+      <button class="btn btn-primary" type="submit">Search</button>
+    </form>
+  </div>
+  <div class="stats stats-5" style="margin-bottom:18px">
+    <div class="glass stat tilt-card"><b id="sHeight">—</b><span>Height</span></div>
+    <div class="glass stat tilt-card"><b id="sSupply">—</b><span>GNR issued</span></div>
+    <div class="glass stat tilt-card"><b id="sRate">—</b><span>Hashrate</span></div>
+    <div class="glass stat tilt-card"><b id="sDiff">—</b><span>Difficulty</span></div>
+    <div class="glass stat tilt-card"><b id="sPool">—</b><span>Pending transactions</span></div>
+  </div>
+  <section class="dash" id="dash" data-default-range="24h" aria-labelledby="dash-h">
+    <div class="dash-head">
+      <h2 id="dash-h" class="dash-title">Network overview</h2>
+      <div class="gk-range" role="group" aria-label="Time range">
+        <button type="button" data-range="1h">1H</button><button type="button" data-range="6h">6H</button><button type="button" data-range="24h">24H</button><button type="button" data-range="7d">7D</button><button type="button" data-range="30d">30D</button><button type="button" data-range="all">ALL</button>
+      </div>
+    </div>
+    <div class="dash-grid">
+      <div class="glass card chart-card wide tilt-card"><div class="gk-card-head"><h3>Network hashrate</h3><b data-kpi="hashrate">—</b></div><div data-chart="hashrate"></div></div>
+      <div class="glass card chart-card supply-card tilt-card"><div class="gk-card-head"><h3>Supply</h3><b data-kpi="cap">21,000,000 GNR</b></div><div id="supplyDisc"></div>
+        <div class="supply-legend"><div><i class="sw on"></i>Issued <b data-kpi="issued">—</b></div><div><i class="sw"></i>Remaining <b data-kpi="remaining">—</b></div></div></div>
+      <div class="glass card chart-card tilt-card"><div class="gk-card-head"><h3>Difficulty</h3><b data-kpi="difficulty">—</b></div><div data-chart="difficulty"></div></div>
+      <div class="glass card chart-card tilt-card"><div class="gk-card-head"><h3>Block time</h3><b data-kpi="block_time">—</b></div><div data-chart="block_time"></div></div>
+      <div class="glass card chart-card tilt-card"><div class="gk-card-head"><h3>Shares per block</h3><b data-kpi="shares">—</b></div><div data-chart="shares"></div></div>
+      <div class="glass card chart-card wide tilt-card"><div class="gk-card-head"><h3>GNR issued over time</h3><b data-kpi="issued2">—</b></div><div data-chart="issued"></div></div>
+    </div>
+    <p class="muted dash-note"><b>How the work is measured.</b> The chain does not know how many people or computers mine: one payout address may stand for many machines, and one person may use several. What it does know is the work. The hashrate is measured from the shares every block credits (about 32 per block), and the difficulty is how much work one block takes; together they show how much work secures the network.</p>
+  </section>
+  <div id="view"></div>
+</main>
+<!--FOOTER-->
+<script src="/assets/fx.js" data-base="/assets/" defer></script>
+<script src="/assets/charts.js" defer></script>
+<script src="/site.js" defer></script>
+<script src="/explorer.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,337 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genoryn | Wallets, network and community</title>
+<meta name="description" content="Discover the Genoryn Krypton ecosystem. Get a wallet, explore the network or join the community.">
+<!--SEO:hub-->
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/assets/genoryn-mark-dark.svg" type="image/svg+xml">
+<!--FX_HEAD-->
+<link rel="preload" href="/assets/fonts/space-grotesk-700.woff2" as="font" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-400.woff2" as="font" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/fx.css">
+<link rel="stylesheet" href="/assets/org.css">
+</head>
+<body data-page="hub">
+<svg aria-hidden="true" width="0" height="0" class="symbols">
+  <symbol id="n-lang" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="wallet" viewBox="0 0 24 24"><path d="M20 9V7H6a2 2 0 0 1 0-4h12v4M4 5v13a2 2 0 0 0 2 2h14v-5M20 10h-5a2 2 0 0 0 0 5h5z"/></symbol>
+  <symbol id="pulse" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M3 20V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H6zM8 9h8m-8 4h5"/></symbol>
+  <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 20v-1a7 5 0 0 1 14 0v1m0-16a4 4 0 0 1 0 8m2 2q4 1 4 6"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q6 3 2 5v14q4-2 10 1 6-3 10-1V5q-5-2-10 1v14"/></symbol>
+  <symbol id="go" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+  <symbol id="meter" viewBox="0 0 24 24"><path d="M4 19a10 10 0 1 1 16 0zM12 5v2M5 9l2 1M19 9l-2 1M12 16l3-7"/><circle cx="12" cy="16" r="1.5"/></symbol>
+  <symbol id="nodes" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="m7 16 5-5 5 5M12 8v3M8 18h8"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 5v6q0 7 9 11 9-4 9-11V5zM8 12l3 3 5-6"/></symbol>
+  <symbol id="code" viewBox="0 0 24 24"><path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 3l-4 18"/></symbol>
+  <symbol id="org-desktop" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="org-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="2"/><path d="M2 18h20l-1 2H3z"/></symbol>
+  <symbol id="org-terminal" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 3 3-3 3m6 0h5"/></symbol>
+  <symbol id="org-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+  <symbol id="org-browser" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 9h20M6 6.5h.1m3 0h.1"/></symbol>
+  <symbol id="org-swap" viewBox="0 0 24 24"><path d="M3 8h18l-4-4m4 12H3l4 4"/></symbol>
+  <symbol id="org-file" viewBox="0 0 24 24"><path d="M14 2H5v20h14V7zM14 2v6h5M8 12h8m-8 4h6"/></symbol>
+  <symbol id="org-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+  <symbol id="org-refresh" viewBox="0 0 24 24"><path d="M4 10a8 8 0 0 1 14-4l2 3m0-6v6h-6M20 14a8 8 0 0 1-14 4l-2-3m0 6v-6h6"/></symbol>
+  <symbol id="org-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="org-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 2-3 5m0 3h.1"/></symbol>
+  <symbol id="org-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.1"/></symbol>
+  <symbol id="org-key" viewBox="0 0 24 24"><circle cx="16" cy="8" r="5"/><path d="m12 12-9 9m2-2 3 3m0-6 2 2"/></symbol>
+  <symbol id="org-pick" viewBox="0 0 24 24"><path d="m3 21 12-12M5 4c7-2 16 6 15 15l-5-8z"/></symbol>
+  <symbol id="org-history" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7 M3 5v6h6m3-5v6l4 2"/></symbol>
+  <symbol id="org-krypton" viewBox="0 0 24 24"><path d="M18 12a6 6 0 1 1-1.5-4M13 12h6M10.5 2v4m3-4v4m-3 12v4m3-4v4" stroke-width="2.4"/></symbol>
+</svg>
+<header id="top"><a class="brand" href="https://genoryn.org/" translate="no"><img alt="" width="32" height="32" src="/assets/genoryn-mark-dark.svg">Genoryn</a>
+<button type="button" class="org-menu" aria-controls="org-navigation" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<nav id="org-navigation" class="org-shortcuts"><a href="#wallets"><svg aria-hidden="true"><use href="#wallet"/></svg>Wallets</a><a href="#network"><svg aria-hidden="true"><use href="#nodes"/></svg>Network</a><a href="#community"><svg aria-hidden="true"><use href="#people"/></svg>Community</a><a href="https://genoryn.io/docs"><svg aria-hidden="true"><use href="#book"/></svg>Documentation</a></nav>
+<a class="back" href="https://genoryn.io/" translate="no"><svg aria-hidden="true"><use href="#go"/></svg><span>Genoryn Krypton</span></a>
+<!--LANG-->
+<button type="button" id="theme" aria-label="Change theme"><svg aria-hidden="true" viewBox="0 0 24 24"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.4 1.4m12.8 12.8 1.4 1.4m0-15.6-1.4 1.4M5.6 18.4l-1.4 1.4"/></g><path class="moon" d="M20.8 14.1A9 9 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/></svg></button></header>
+<main>
+<section class="hero">
+  <div class="org-stage">
+    <div class="intro">
+      <p class="eyebrow" translate="no">GENORYN KRYPTON <span>/</span> GNR</p>
+      <h1>Explore Genoryn</h1>
+      <p>Get a wallet, follow the network and meet the community.</p>
+      <div class="actions">
+        <a class="primary" href="https://genoryn.app/" data-glyph="wallet"><svg aria-hidden="true"><use href="#wallet"/></svg><span>Get the wallet</span></a>
+        <a href="https://genoryn.exchange/" data-glyph="org-swap"><svg aria-hidden="true"><use href="#org-swap"/></svg><span>Exchange</span></a>
+      </div>
+    </div>
+    <div class="org-machine" aria-hidden="true">
+      <svg class="org-model" viewBox="0 0 740 540" fill="none" stroke="none">
+        <defs>
+          <pattern id="org-grid" width="80" height="44" patternUnits="userSpaceOnUse">
+            <path d="M0 0 80 44M80 0 0 44" stroke="#fff" stroke-opacity=".18" stroke-width=".8"/>
+            <circle cx="40" cy="22" r="1.5" fill="#fff" opacity=".52"/>
+          </pattern>
+          <pattern id="org-dots" width="6" height="6" patternUnits="userSpaceOnUse">
+            <circle cx="3" cy="3" r=".9" fill="#fff" opacity=".64"/>
+          </pattern>
+          <linearGradient id="org-smoke" x1="0" x2=".82" y2="1">
+            <stop stop-color="#999"/>
+            <stop offset=".13" stop-color="#404040"/>
+            <stop offset=".49" stop-color="#171717"/>
+            <stop offset=".78" stop-color="#090909"/>
+            <stop offset="1" stop-color="#363636"/>
+          </linearGradient>
+          <linearGradient id="org-wall">
+            <stop stop-color="#c2c2c2"/>
+            <stop offset=".02" stop-color="#3c3c3c"/>
+            <stop offset=".1" stop-color="#191919"/>
+            <stop offset=".31" stop-color="#464646"/>
+            <stop offset=".46" stop-color="#0f0f0f"/>
+            <stop offset=".5" stop-color="#737373"/>
+            <stop offset=".55" stop-color="#333"/>
+            <stop offset=".7" stop-color="#454545"/>
+            <stop offset=".91" stop-color="#141414"/>
+            <stop offset=".98" stop-color="#888"/>
+            <stop offset="1" stop-color="#ddd"/>
+          </linearGradient>
+          <linearGradient id="org-glass" x1="0" x2=".85" y2="1">
+            <stop stop-color="#fff" stop-opacity=".64"/>
+            <stop offset=".25" stop-color="#fff" stop-opacity=".1"/>
+            <stop offset=".62" stop-color="#fff" stop-opacity=".02"/>
+            <stop offset=".91" stop-color="#fff" stop-opacity=".06"/>
+            <stop offset="1" stop-color="#fff" stop-opacity=".35"/>
+          </linearGradient>
+          <linearGradient id="org-edge">
+            <stop stop-color="#f7f7f7"/>
+            <stop offset=".09" stop-color="#a0a0a0"/>
+            <stop offset=".33" stop-color="#333"/>
+            <stop offset=".48" stop-color="#aaa"/>
+            <stop offset=".5" stop-color="#fff"/>
+            <stop offset=".57" stop-color="#999"/>
+            <stop offset=".82" stop-color="#4c4c4c"/>
+            <stop offset=".98" stop-color="#fff"/>
+          </linearGradient>
+          <radialGradient id="org-bloom">
+            <stop stop-color="#fff"/>
+            <stop offset=".24" stop-color="#fff" stop-opacity=".37"/>
+            <stop offset=".6" stop-color="#fff" stop-opacity=".095"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+          </radialGradient>
+          <path id="org-plane" d="M-204-14 -30-110Q0-126 30-110L204-14Q230 0 204 14L30 110Q0 126-30 110L-204 14Q-230 0-204-14Z"/>
+          <g id="org-layer">
+            <path d="M-217 0V14Q-217 21-204 28L-30 124Q0 140 30 124L204 28Q217 21 217 14V0Z" fill="url(#org-wall)" stroke="url(#org-edge)" stroke-width="1.3"/>
+            <path d="M-216 8Q-215 13-204 19L-30 115Q0 131 30 115L204 19Q215 13 216 8" stroke="#fff" stroke-opacity=".35"/>
+            <use href="#org-plane" fill="url(#org-smoke)" stroke="url(#org-edge)" stroke-width="2"/>
+            <use href="#org-plane" transform="scale(.965)" fill="url(#org-glass)" stroke="#fff" stroke-opacity=".23"/>
+            <path d="M-195 26l35 19m5 3 13 7m5 3 3 2" stroke="#fff" stroke-width="2.3"/>
+            <path d="M113 71l70-38" stroke="#fff" stroke-width="4" stroke-dasharray="1 4"/>
+          </g>
+          <g id="org-deck">
+            <use href="#org-layer"/>
+            <use href="#org-plane" transform="scale(.9)" fill="url(#org-dots)" stroke="url(#org-edge)" stroke-width="1.6"/>
+            <ellipse cy="-8" rx="216" ry="113" fill="url(#org-bloom)"/>
+            <use href="#org-plane" transform="scale(.68)" fill="url(#org-glass)" stroke="#fff"/>
+            <use href="#org-plane" transform="scale(.63)" stroke="#fff" stroke-dasharray="1 5"/>
+          </g>
+          <path id="org-traces" d="M0 352 -235 222V168L-375 91M-96 357 -284 254L-364 298M-120 368 -253 295H-358M-50 350 -281 477H-374M-10 372 -190 471V535M-6 194 -194 91V32L-260-4M-13 264 -315 98M-84 341 -321 471"/>
+          <g id="org-rail">
+            <use href="#org-traces" stroke="#fff" stroke-width="1" opacity=".37"/>
+            <use class="org-pulse" href="#org-traces" stroke="#fff" stroke-width="1.6" stroke-dasharray="3 6 24 506"/>
+            <g fill="#fff">
+              <circle cx="-235" cy="222" r="2"/><circle cx="-235" cy="168" r="3"/>
+              <circle cx="-284" cy="254" r="2.5"/><circle cx="-190" cy="471" r="2.5"/>
+              <circle cx="-194" cy="91" r="2.5"/><circle cx="-253" cy="295" r="2.5"/>
+              <circle cx="-285" cy="451" r="3"/>
+            </g>
+            <g fill="url(#org-bloom)">
+              <circle cx="-235" cy="168" r="23"/><circle cx="-284" cy="254" r="23"/>
+              <circle cx="-285" cy="451" r="20"/><circle cx="-190" cy="471" r="16"/>
+            </g>
+            <path d="M-270 92h12m-6-6v12M-321 340h12m-6-6v12M-128 473h12m-6-6v12" stroke="#fff" opacity=".74"/>
+          </g>
+          <g id="org-chip">
+            <path d="M186 128A58 58 0 1 1 171.1 89.19" stroke-width="30" fill="none" stroke="currentColor" stroke-linecap="butt"/>
+            <path d="M134 113h67v30h-67zM106 31h14v48h-14zM136 31h14v48h-14zM106 178h14v47h-14zM136 178h14v47h-14z" fill="currentColor"/>
+          </g>
+        </defs>
+        <g transform="translate(370 0)">
+          <rect x="-370" width="740" height="540" fill="url(#org-grid)" opacity=".42"/>
+          <use href="#org-rail"/>
+          <use href="#org-rail" transform="scale(-1 1)"/>
+          <ellipse cy="277" rx="346" ry="236" fill="url(#org-bloom)" opacity=".65"/>
+          <g transform="translate(0 346)">
+            <use href="#org-deck"/>
+            <path d="M-197 0V-170M-22 101V-70M22 101V-70M197 0V-170" stroke="#fff" stroke-opacity=".6" stroke-dasharray="1 4"/>
+          </g>
+          <g class="org-mid">
+            <use href="#org-deck" y="264"/>
+            <ellipse cy="328" rx="229" ry="92" fill="url(#org-bloom)" opacity=".58"/>
+          </g>
+          <g class="org-face">
+            <use href="#org-layer" y="183"/>
+            <use href="#org-plane" transform="translate(0 183) scale(.9)" fill="url(#org-dots)" opacity=".35"/>
+            <use href="#org-plane" transform="translate(0 183) scale(.87)" stroke="#fff" stroke-opacity=".38" stroke-width="1" stroke-dasharray="2 5"/>
+            <ellipse cy="180" rx="163" ry="81" fill="url(#org-bloom)" opacity=".37"/>
+            <g class="org-emblem">
+              <g transform="translate(0 192) matrix(.92 -.51 .92 .51 0 0) translate(-128 -128)" color="#111"><use href="#org-chip"/></g>
+              <g transform="translate(0 187) matrix(.92 -.51 .92 .51 0 0) translate(-128 -128)" color="#929292"><use href="#org-chip"/></g>
+              <g transform="translate(0 182) matrix(.92 -.51 .92 .51 0 0) translate(-128 -128)" color="#fff"><use href="#org-chip"/></g>
+            </g>
+            <g class="org-glyph" transform="translate(0 182) matrix(8 -4.4 8 4.4 0 0) translate(-12 -12)" stroke="#fff" stroke-width="1.75">
+              <use width="24" height="24" href="#pulse"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <nav class="org-services" aria-label="Genoryn">
+    <a href="https://genoryn.trade/" data-glyph="org-swap"><svg aria-hidden="true"><use href="#org-swap"/></svg><span>Quick Swap</span><svg aria-hidden="true"><use href="#go"/></svg></a>
+    <a href="https://genoryn.live/" data-glyph="pulse"><svg aria-hidden="true"><use href="#pulse"/></svg><span>Genoryn Live</span><svg aria-hidden="true"><use href="#go"/></svg></a>
+    <a href="https://genoryn.net/" data-glyph="nodes"><svg aria-hidden="true"><use href="#nodes"/></svg><span>Seed node</span><svg aria-hidden="true"><use href="#go"/></svg></a>
+    <a href="https://genoryn.io/mining" data-glyph="org-pick"><svg aria-hidden="true"><use href="#org-pick"/></svg><span>Mining</span><svg aria-hidden="true"><use href="#go"/></svg></a>
+    <a href="https://genoryn.community/" data-glyph="people"><svg aria-hidden="true"><use href="#people"/></svg><span>Community</span><svg aria-hidden="true"><use href="#go"/></svg></a>
+    <a href="https://genoryn.io/talks/open" data-glyph="chat"><svg aria-hidden="true"><use href="#chat"/></svg><span>Chat</span><svg aria-hidden="true"><use href="#go"/></svg></a>
+  </nav>
+</section>
+<section class="org-monitor" id="network" aria-labelledby="chain-title">
+  <div class="org-monitor-title">
+    <h2 id="chain-title"><i aria-hidden="true"></i><span translate="no">Mainnet</span></h2>
+    <time id="at" translate="no">—</time>
+    <a href="https://genoryn.io/explorer"><span>Block explorer</span><svg aria-hidden="true"><use href="#go"/></svg></a>
+  </div>
+  <div class="org-metrics">
+    <div><span><svg aria-hidden="true"><use href="#cube"/></svg><span>Block height</span></span><b data-stat="height" translate="no">—</b></div>
+    <div><span><svg aria-hidden="true"><use href="#pulse"/></svg><span>Hashrate</span></span><b data-stat="hashrate" translate="no">—</b></div>
+    <div><span><svg aria-hidden="true"><use href="#meter"/></svg><span>Difficulty</span></span><b data-stat="difficulty" translate="no">—</b></div>
+    <div><span><svg aria-hidden="true"><use href="#nodes"/></svg><span>Connected peers</span></span><b data-stat="peers" translate="no">—</b></div>
+  </div>
+  <div class="org-tip"><span>Block hash</span><code data-stat="tip" translate="no">—</code></div>
+</section>
+<nav class="org-portals" aria-label="Genoryn">
+  <section id="wallets">
+    <a href="https://genoryn.app/" class="org-destination">
+      <img class="illustration" loading="lazy" aria-hidden="true" alt="" width="180" height="140" src="/assets/org-wallet.svg">
+      <div class="org-host" translate="no"><span><svg aria-hidden="true"><use href="#wallet"/></svg></span>genoryn.app<svg aria-hidden="true"><use href="#go"/></svg></div>
+      <h2>Wallets</h2>
+      <p translate="no">Windows · Linux · macOS · Android · Chrome</p>
+    </a>
+    <div class="org-links">
+      <a href="https://genoryn.io/articles/choose-a-gnr-wallet"><svg aria-hidden="true"><use href="#wallet"/></svg><span>Choose a GNR wallet</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+      <a href="https://genoryn.app/#android"><svg aria-hidden="true"><use href="#org-phone"/></svg><span>Android wallet</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+    </div>
+  </section>
+  <section id="explore">
+    <a href="https://genoryn.live/" class="org-destination">
+      <img class="illustration" loading="lazy" aria-hidden="true" alt="" width="180" height="140" src="/assets/org-live.svg">
+      <div class="org-host" translate="no"><span><svg aria-hidden="true"><use href="#pulse"/></svg></span>genoryn.live<svg aria-hidden="true"><use href="#go"/></svg></div>
+      <h2>Genoryn Live</h2>
+      <p>The network, live in 3D.</p>
+    </a>
+    <div class="org-links">
+      <a href="https://genoryn.live/#world"><svg aria-hidden="true"><use href="#n-lang"/></svg><span>Network map</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+      <a href="https://genoryn.live/#history"><svg aria-hidden="true"><use href="#org-history"/></svg><span>Chain history</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+    </div>
+  </section>
+  <section id="main">
+    <a href="https://genoryn.io/" class="org-destination">
+      <img class="illustration" loading="lazy" aria-hidden="true" alt="" width="180" height="140" src="/assets/org-home.svg">
+      <div class="org-host" translate="no"><span><svg aria-hidden="true"><use href="#org-krypton"/></svg></span>GNR<svg aria-hidden="true"><use href="#go"/></svg></div>
+      <h2 translate="no">Genoryn Krypton</h2>
+      <p>Guides · API · SDK</p>
+    </a>
+    <div class="org-links">
+      <a href="https://genoryn.io/docs"><svg aria-hidden="true"><use href="#book"/></svg><span>Documentation</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+      <a href="https://genoryn.exchange/"><svg aria-hidden="true"><use href="#org-swap"/></svg><span>Exchange</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+    </div>
+  </section>
+  <section id="community">
+    <a href="https://genoryn.community/" class="org-destination">
+      <img class="illustration" loading="lazy" aria-hidden="true" alt="" width="180" height="140" src="/assets/org-community.svg">
+      <div class="org-host" translate="no"><span><svg aria-hidden="true"><use href="#people"/></svg></span>genoryn.community<svg aria-hidden="true"><use href="#go"/></svg></div>
+      <h2>Community</h2>
+      <p>News · Articles · Forum</p>
+    </a>
+    <div class="org-links">
+      <a href="https://genoryn.community/#news"><svg aria-hidden="true"><use href="#org-file"/></svg><span>Community news</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+      <a href="https://genoryn.io/talks/open/forum"><svg aria-hidden="true"><use href="#people"/></svg><span>Forum</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+    </div>
+  </section>
+  <section id="talks">
+    <a href="https://genoryn.io/talks/open" class="org-destination">
+      <img class="illustration" loading="lazy" aria-hidden="true" alt="" width="180" height="140" src="/assets/org-talks.svg">
+      <div class="org-host" translate="no"><span><svg aria-hidden="true"><use href="#chat"/></svg></span>genoryn.chat<svg aria-hidden="true"><use href="#go"/></svg></div>
+      <h2>Genoryn Talks</h2>
+      <p>Live chat · Direct messages</p>
+    </a>
+    <div class="org-links">
+      <a href="https://genoryn.io/talks/open"><svg aria-hidden="true"><use href="#chat"/></svg><span>Chat</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+      <a href="https://genoryn.io/talks/open/messages"><svg aria-hidden="true"><use href="#org-mail"/></svg><span>Messages</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+    </div>
+  </section>
+  <section id="seed">
+    <a href="https://genoryn.net/" class="org-destination">
+      <img class="illustration" loading="lazy" aria-hidden="true" alt="" width="180" height="140" src="/assets/org-node.svg">
+      <div class="org-host" translate="no"><span><svg aria-hidden="true"><use href="#nodes"/></svg></span>genoryn.net<svg aria-hidden="true"><use href="#go"/></svg></div>
+      <h2>Network</h2>
+      <p>Full node · Peers</p>
+    </a>
+    <div class="org-links">
+      <a href="https://genoryn.io/full-node"><svg aria-hidden="true"><use href="#nodes"/></svg><span>Run a full node</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+      <a href="https://genoryn.io/mining"><svg aria-hidden="true"><use href="#org-pick"/></svg><span>Mining</span><svg aria-hidden="true"><use href="#next"/></svg></a>
+    </div>
+  </section>
+</nav>
+  <!--PREVIEW_STRIP-->
+</main>
+<footer>
+  <div class="org-footer">
+    <div class="org-signature">
+      <a class="brand" translate="no" href="#top"><img alt="" width="38" height="38" src="/assets/genoryn-mark-dark.svg">Genoryn Krypton</a>
+      <p>Find wallets, network data, guides and discussions in one place.</p>
+      <a href="https://genoryn.io/" translate="no"><svg aria-hidden="true"><use href="#go"/></svg>Genoryn Krypton</a>
+    </div>
+    <section><h2><svg aria-hidden="true"><use href="#wallet"/></svg><span>Wallets</span></h2>
+      <a href="https://genoryn.app/#windows" translate="no"><svg aria-hidden="true"><use href="#org-desktop"/></svg>Windows</a>
+      <a href="https://genoryn.app/#macos" translate="no"><svg aria-hidden="true"><use href="#org-laptop"/></svg>macOS</a>
+      <a href="https://genoryn.app/#linux" translate="no"><svg aria-hidden="true"><use href="#org-terminal"/></svg>Linux</a>
+      <a href="https://genoryn.app/#android" translate="no"><svg aria-hidden="true"><use href="#org-phone"/></svg>Android</a>
+      <a href="https://genoryn.app/#extension" translate="no"><svg aria-hidden="true"><use href="#org-browser"/></svg>Chrome</a>
+    </section>
+    <section><h2><svg aria-hidden="true"><use href="#n-lang"/></svg><span>Network</span></h2>
+      <a href="https://genoryn.live/"><svg aria-hidden="true"><use href="#pulse"/></svg>Genoryn Live</a>
+      <a href="https://genoryn.io/explorer"><svg aria-hidden="true"><use href="#cube"/></svg>Explorer</a>
+      <a href="https://genoryn.net/"><svg aria-hidden="true"><use href="#nodes"/></svg>Full node</a>
+      <a href="https://genoryn.io/mining"><svg aria-hidden="true"><use href="#org-pick"/></svg>Mining</a>
+      <a href="https://genoryn.exchange/"><svg aria-hidden="true"><use href="#org-swap"/></svg>Exchange</a>
+      <a href="https://genoryn.trade/"><svg aria-hidden="true"><use href="#org-swap"/></svg>Quick Swap</a>
+    </section>
+    <section><h2><svg aria-hidden="true"><use href="#people"/></svg><span>Community</span></h2>
+      <a href="https://genoryn.community/#news"><svg aria-hidden="true"><use href="#org-file"/></svg>News</a>
+      <a href="https://genoryn.io/articles"><svg aria-hidden="true"><use href="#book"/></svg>Articles</a>
+      <a href="https://genoryn.io/talks/open/forum"><svg aria-hidden="true"><use href="#people"/></svg>Forum</a>
+      <a href="https://genoryn.io/talks/open"><svg aria-hidden="true"><use href="#chat"/></svg>Genoryn Talks</a>
+      <a href="https://genoryn.io/updates"><svg aria-hidden="true"><use href="#org-refresh"/></svg>Updates</a>
+    </section>
+    <section><h2><svg aria-hidden="true"><use href="#shield"/></svg><span>Security</span></h2>
+      <a href="https://genoryn.io/audits"><svg aria-hidden="true"><use href="#shield"/></svg>Security audits</a>
+      <a href="https://genoryn.io/cryptographic-agility"><svg aria-hidden="true"><use href="#org-key"/></svg>Cryptographic agility</a>
+      <a href="https://genoryn.io/privacy"><svg aria-hidden="true"><use href="#org-lock"/></svg>Privacy</a>
+      <a href="https://genoryn.io/legal"><svg aria-hidden="true"><use href="#org-file"/></svg>Legal and terms</a>
+      <a href="https://genoryn.io/help"><svg aria-hidden="true"><use href="#org-help"/></svg>Get help</a>
+    </section>
+  </div>
+  <div class="org-colophon">
+    <a href="https://genoryn.io/about"><svg aria-hidden="true"><use href="#org-info"/></svg>About</a>
+    <a href="https://genoryn.io/docs"><svg aria-hidden="true"><use href="#book"/></svg>Documentation</a>
+    <a href="https://genoryn.io/faq"><svg aria-hidden="true"><use href="#org-help"/></svg>FAQ</a>
+    <a href="https://github.com/genoryn/genoryn"><svg aria-hidden="true"><use href="#code"/></svg><span>GitHub ↗</span></a>
+  </div>
+  <div class="wordmark" aria-hidden="true" translate="no">Genoryn</div>
+</footer>
+<script src="/assets/hub.js" defer></script>
+<script src="/assets/org-sky.js" defer></script>
+</body>
+</html>

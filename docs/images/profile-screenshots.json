@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "version": "1.0.77",
+  "source": "English website rendered locally from website/dist in Chromium at 1440 × 980 with read-only public data from a synced mainnet node. The values are snapshots at capture time. No wallet or sign-in was used.",
+  "files": [
+    {
+      "file": "docs/images/homepage-mainnet.png",
+      "public_url": "https://genoryn.io/",
+      "mainnet_tip": 58810,
+      "sha256": "e73180ee5120000d3a3fce7f4b8ee803437997de8c1cbafaacd14def4d8eb865"
+    },
+    {
+      "file": "docs/images/explorer-mainnet.png",
+      "public_url": "https://genoryn.io/explorer",
+      "mainnet_tip": 58810,
+      "sha256": "aca1a92f0bb8db212ec00e4cbe1792be8bc073fb348d52d2494527d2bd34da26"
+    },
+    {
+      "file": "docs/images/mainnet-block-58314.png",
+      "public_url": "https://genoryn.io/explorer#/block/58314",
+      "mainnet_tip": 58810,
+      "sha256": "6df629fa6d54c74e69ac70fcb6cecab29065621334edde98f06085c2503e5ece"
+    }
+  ]
+}

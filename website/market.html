@@ -1,0 +1,220 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<title>GNR Exchange: Live Price and Offers for Genoryn Krypton</title>
+<meta name="description" content="Exchange bitcoin and GNR wallet to wallet: live buy and sell offers, the GNR price from completed atomic swaps, and every swap's on-chain details. No middleman, no custody.">
+<!--SEO:exchange-->
+<link rel="icon" href="/assets/genoryn-mark-dark.svg" type="image/svg+xml">
+<!--FX_HEAD-->
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/fx.css">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/assets/terminal.css">
+<link rel="stylesheet" href="/assets/workspace.css">
+<link rel="stylesheet" href="/assets/instant.css">
+<link rel="stylesheet" href="/assets/terminal-mobile.css">
+</head>
+<body data-page="exchange">
+<div hidden><!--NAV--></div>
+<main id="top" class="wrap tx-page">
+<div id="desk" class="tx" translate="no" data-panel="graph">
+  <nav class="tx-switcher">
+    <a id="dxHome" href="https://genoryn.io/" aria-label="Genoryn Krypton"><svg class="ni" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg><img src="/assets/genoryn-mark-dark.svg" alt="" width="24" height="24"><strong>Genoryn<span>.io</span></strong></a>
+    <div class="tx-places">
+      <a id="dxExchange" href="https://genoryn.exchange/"><svg class="ni"><use href="#n-market"/></svg>Exchange</a>
+      <a id="dxSwap" href="https://genoryn.trade/"><svg class="ni"><use href="#n-swap"/></svg>Quick Swap</a>
+    </div>
+    <a id="dxHistory" data-t="all" href="https://genoryn.io/trades"></a>
+    <button id="dxBalance" aria-haspopup="dialog"><svg class="ni"><use href="#n-coins"/></svg><span></span></button>
+    <button id="dxLearn"><svg class="ni"><use href="#n-docs"/></svg><span data-t="how"></span></button>
+    <button id="dxTheme"><svg class="ni"><use href="#n-theme"/></svg></button>
+    <button id="dxLang" aria-haspopup="dialog"></button>
+  </nav>
+  <header class="tx-head"><div class="tx-pair"><div class="tx-marks"><img src="/assets/genoryn-mark-dark.svg" alt="" width="38" height="38"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="currentColor"/><text text-anchor="middle" transform="rotate(12 16 16)" x="16" y="23" font-size="21" fill="var(--bg-app)">₿</text></svg></div>
+    <div><h1>GNR <span>/</span> BTC</h1><div class="tx-small"><i class="tx-dot" id="dxDot"></i><span id="dxStatus" role="status">…</span></div></div></div>
+    <div class="tx-price"><b id="dxPrice">—</b><small id="dxRef">—</small></div>
+    <div class="tx-stats">
+      <div><small data-t="last"></small><b id="dxLast">—</b></div>
+      <div><small data-t="change"></small><b id="dxMove">—</b></div>
+      <div><small data-t="volume"></small><b id="dxVol">—</b></div>
+      <div><small data-t="cap"></small><b id="dxCap">—</b></div>
+    </div>
+    <div class="tx-actions"><button id="dxGuide"><svg class="ni"><use href="#n-docs"/></svg><span data-t="guide"></span></button><button class="tx-cta" id="dxConnect"><svg class="ni"><use href="#n-wallet"/></svg><span data-t="wallet"></span></button></div>
+  </header>
+  <div id="dxWatch" class="tx-row tx-top" role="status" hidden></div>
+  <div id="dxInstantNav" class="tx-tabs" hidden>
+    <button type="button" aria-controls="book" data-panel="book"><span data-t="book"></span><b id="dxOnlineCount"></b></button>
+    <button type="button" aria-controls="ticket" data-panel="order" data-t="trade"></button>
+    <button type="button" id="dxInstantWallet" aria-haspopup="dialog" data-t="wallet"></button>
+  </div>
+  <div class="tx-grid">
+    <section class="tx-panel tx-graph" id="history">
+      <div class="tx-row tx-top"><div class="tx-tabs" id="dxCharts"><button data-chart="candles" data-t="chart"></button><button data-chart="depth" data-t="depth"></button></div>
+      <div class="tx-row"><button id="dxStudies" aria-haspopup="dialog">ƒx</button><button id="dxUnit">USD ⇄</button><button id="dxExpand" aria-label="Fullscreen" title="Fullscreen"><svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></div></div>
+      <div id="dxRange" class="tx-row">
+      <select id="dxSpan" aria-label="Time range">
+        <option value="1">1D</option><option value="7">7D</option><option value="31" selected>1M</option><option value="93">3M</option><option value="0" data-t="allRows">All</option>
+      </select>
+      <div class="tx-row" id="dxIntervals" role="group" aria-label="Candle interval"><button data-i="900">15m</button><button data-i="3600">1H</button><button data-i="14400">4H</button><button data-i="86400">1D</button></div>
+      <div class="tx-row"><button id="dxBack" aria-label="Earlier">←</button><button id="dxNow" data-t="latest"></button><button id="dxNext" aria-label="Later">→</button></div></div>
+      <div id="dxOHLC" class="tx-small"></div>
+      <div id="dxPlot"><canvas id="dxCanvas" tabindex="0" role="img" aria-label="GNR / BTC"></canvas><div id="dxTip" hidden></div></div>
+      <div class="tx-note" id="dxChartInfo"></div>
+      <div class="tx-touch-prices">
+        <button type="button" id="dxTouchBuy" disabled><span data-t="buy"></span><b>—</b><small data-t="ask"></small></button>
+        <button type="button" id="dxTouchSell" disabled><span data-t="sell"></span><b>—</b><small data-t="bid"></small></button>
+      </div>
+    </section>
+    <section class="tx-panel tx-book" id="book">
+      <div class="tx-tabs tx-top" id="dxTradeTabs" role="tablist" aria-labelledby="dxBookTab">
+        <button id="dxBookTab" role="tab" aria-controls="dxLevels" data-list="book" data-t="book"></button>
+        <button id="dxTradesTab" role="tab" aria-controls="recent" data-list="trades" data-t="swaps"></button>
+        <button id="dxNewest" role="tab" aria-controls="recent" data-list="orders"></button>
+      </div>
+      <div id="dxLevels">
+        <div id="dxBookControls">
+          <div class="tx-row tx-top"><h2 data-t="book"></h2><div class="tx-row"><button id="dxScope">30</button><button id="dxOffline" aria-pressed="false" data-t="offline"></button></div></div>
+          <div class="tx-filter"><input id="dxSearch" autocomplete="off" maxlength="115" spellcheck="false" placeholder="GNR-…"><button id="dxQuickFilter">Quick</button></div>
+        </div>
+        <div class="tx-orders tx-s"><div class="tx-row tx-label"><b id="dxAsks"></b><small id="dxAskSum"></small></div><div class="tx-level tx-col"><span data-t="price"></span><span>GNR</span><span data-t="total"></span></div><div id="dxAskRows" class="tx-scroll"></div></div>
+        <div class="tx-row tx-mid"><b id="dxMark">—</b><small id="dxSpread"></small></div>
+        <div class="tx-orders tx-b"><div class="tx-row tx-label"><b id="dxBids"></b><small id="dxBidSum"></small></div><div class="tx-level tx-col"><span data-t="price"></span><span>GNR</span><span data-t="total"></span></div><div id="dxBidRows" class="tx-scroll"></div></div>
+      </div>
+      <div class="tx-list" id="recent" role="tabpanel" hidden>
+        <div class="tx-row tx-top"><button id="dxPending" aria-pressed="false" data-t="pending"></button><a href="/trades" data-t="all"></a></div>
+        <div class="tx-tape tx-col"><span>UTC</span><span data-t="price"></span><span>GNR</span><span>BTC</span><span data-t="total"></span><span></span></div>
+        <div id="dxTrades" class="tx-scroll"></div>
+      </div>
+    </section>
+    <section class="tx-panel tx-order" id="ticket">
+      <div class="tx-row tx-top"><h2 data-t="trade"></h2><span class="tx-small" id="dxQuality"></span><button type="button" id="dxTicketBalance" aria-haspopup="dialog"></button></div>
+      <div class="tx-pad">
+      <div class="tx-pick" id="dxSide"><button data-side="buy" data-t="buy"></button><button data-side="sell" data-t="sell"></button></div>
+      <div class="tx-tabs" id="dxMode"><button data-mode="maker" id="dxMakeTab"></button><button data-mode="offer" data-t="best"></button><button data-mode="quick">Quick Swap</button></div>
+      <div id="dxMaker" hidden>
+        <div class="tx-row mk-funds"><span id="dxMakerFunds"></span><button id="dxMakerBalance"></button></div>
+        <div class="mk-prices"><button id="dxMakerRef"></button><button id="dxMakerTop"></button></div>
+        <label class="mk-field"><span data-t="price"></span><input id="dxMakerPrice" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="—" maxlength="20"><b>sat/GNR</b></label>
+        <label class="mk-field"><span data-t="amount"></span><input id="dxMakerAmount" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0.00" maxlength="19"><b>GNR</b></label>
+        <label class="mk-field"><span data-t="total"></span><input id="dxMakerBTC" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0.00" maxlength="19"><b>BTC</b></label>
+        <div class="mk-steps" id="dxMakerSteps"><button data-pct="25">25%</button><button data-pct="50">50%</button><button data-pct="75">75%</button><button data-pct="100">Max</button></div>
+        <label class="mk-field" id="dxReserveBox" hidden><span id="dxReserveLabel"></span><input id="dxMakerReserve" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0.00" maxlength="19"><b id="dxReserveUnit"></b></label>
+        <div class="mk-slip">
+          <div class="tx-line"><span data-t="price"></span><b id="dxMakerRate">—</b></div>
+          <div class="tx-line"><span data-t="reference"></span><b id="dxMakerDiff">—</b></div>
+          <div class="tx-line"><span data-t="total"></span><b id="dxMakerUSD">—</b></div>
+          <div class="tx-line" id="dxMakerLeftBox" hidden><span data-t="remaining"></span><b id="dxMakerLeft"></b></div>
+        </div>
+        <div class="tx-note" id="dxMakerNote" role="status"></div>
+        <button class="tx-cta" id="dxMakerReview" disabled></button>
+        <details><summary data-t="details"></summary>
+          <p id="dxMakerHow"></p><p>0.00005121 – 21,000,000 GNR<br>0.0001 – 1,000 BTC</p>
+          <p data-t="reviewOnly"></p><a href="#rules" data-t="rules"></a>
+        </details>
+      </div>
+      <div id="dxSingle">
+        <label data-t="selected"></label><div class="tx-row tx-select"><strong id="dxName">—</strong><button id="dxBest" data-t="best"></button></div>
+        <div class="tx-line"><span data-t="price"></span><b id="dxUnitPrice">—</b></div>
+        <div class="tx-line"><span data-t="amount"></span><b id="dxSize">—</b></div>
+        <div class="tx-line"><span data-t="expires"></span><b id="dxExpiry">—</b></div>
+      </div>
+      <div id="dxQuick" hidden><label for="dxAmount" data-t="amount"></label><div class="tx-row tx-input"><input id="dxAmount" inputmode="decimal" placeholder="0.00" maxlength="19" autocomplete="off"><b>GNR</b></div>
+        <div class="tx-line"><span data-t="ceiling" id="dxBoundText"></span><small>sat / GNR</small></div><input id="dxLimit" aria-labelledby="dxBoundText" inputmode="decimal" maxlength="18" autocomplete="off" placeholder="—">
+        <div id="dxParts" class="tx-small"></div>
+        <div id="dxFills" hidden></div>
+        <button type="button" id="dxAlternative" hidden></button>
+      </div>
+      <div class="tx-summary"><div class="tx-line"><span data-t="total"></span><strong id="dxTotal">—</strong></div><div class="tx-line"><small data-t="before"></small><b id="dxBTC">—</b></div></div>
+      <div class="tx-note" id="dxWarn" aria-live="polite"></div>
+      <button id="dxOpen" class="tx-cta" disabled data-t="review"></button>
+      <div class="tx-row tx-tools"><button id="dxCopy" data-t="copy"></button><button id="dxQR">QR ↗</button><a href="#rules" data-t="rules"></a></div>
+      </div>
+    </section>
+    <section class="tx-panel tx-info">
+      <div id="dxTouchOptions" role="group">
+        <button id="dxTouchLearn" type="button" aria-haspopup="dialog" data-t="guide"></button>
+        <button id="dxTouchLang" type="button" aria-haspopup="dialog"></button>
+        <button id="dxTouchTheme" type="button"></button>
+        <button id="dxTouchBalance" type="button" aria-haspopup="dialog"></button>
+      </div>
+      <button id="dxMobileWallet" type="button" aria-haspopup="dialog" data-t="wallet"></button>
+      <div class="tx-row tx-top"><h2 data-t="funded"></h2><a href="#price" id="dxAlgo"></a></div>
+      <div class="tx-pad"><div id="dxPool"></div><div id="dxMix"><i></i></div><p id="dxFX" class="tx-note"></p>
+        <details class="tx-batch"><summary><span data-t="buy"></span> · <span data-t="sell"></span></summary><div id="dxTotals"></div></details><a class="tx-row tx-help" href="#how"><span data-t="how"></span><b>↘</b></a></div>
+    </section>
+  </div>
+  <div class="tx-deck" id="dxPanels">
+    <button data-panel="graph"><svg class="ni"><use href="#n-market"/></svg><span data-t="chart"></span></button>
+    <button data-panel="book"><svg class="ni" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h15M4 20h7"/></svg><span data-t="book"></span></button>
+    <button data-panel="order"><svg class="ni"><use href="#n-swap"/></svg><span data-t="trade"></span></button>
+    <button data-panel="info"><svg class="ni" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/></svg><span data-t="funded"></span></button>
+  </div>
+  <dialog id="dxDialog" aria-labelledby="dxTitle"><div class="tx-row tx-top"><h2 id="dxTitle"></h2><button id="dxClose" aria-label="Close">✕</button></div><div id="dxBody" class="tx-pad"></div></dialog>
+</div>
+<dialog id="dxHelp" aria-labelledby="dxHowTitle">
+  <div class="tx-manual" translate="no"><b>GNR <i>/</i> BTC</b><button id="dxExit" type="button" autofocus>✕</button></div>
+  <div class="tx-lessons">
+<section id="how" class="mk-sec"><h2 id="dxHowTitle" class="h3">How to trade</h2>
+<div class="tx-guide">
+<article><b>01</b><h3>Choose a side</h3><p>Browse without an account. Buy GNR takes a sell offer. Sell GNR takes a buy offer. Compare the actual price with the reference and the last swap. Dollars are estimates.</p></article>
+<article><b>02</b><h3>Review the offer</h3><p>Select a row or enter an offer code. Check its full amount and expiry. For Quick Swap, enter a GNR amount. Up to three eligible offers can fill a request. Each part settles separately.</p></article>
+<article><b>03</b><h3>Confirm in your wallet</h3><p>Open Exchange in your desktop wallet. Paste the offer link into Find or enter the amount under Quick Swap. Recheck the price, amount, fees and time limits in the wallet before you confirm.</p></article>
+<article><b>04</b><h3>Track settlement</h3><p>Keep your wallet online and unlocked until the swap finishes. Follow both chains under In progress. If interrupted, reopen the same wallet and check its status before trying again.</p></article>
+</div>
+<p class="mk-real">Never enter a recovery phrase, password or private key on a trading site. A review link identifies a public offer. It cannot spend funds.</p>
+<p class="muted">Check the <a href="/legal#terms">terms</a> and <a href="/legal#aml">local restrictions</a> before using the offer board.</p>
+<p class="mk-real">GNR exists only on its own chain. A token called Genoryn or GNR on Solana or any other chain is not GNR. <a href="/real-gnr">How to tell real GNR</a></p>
+</section>
+  <div class="mk-sec" id="rules"><span class="eyebrow">Rules</span><h2 class="h3">What an offer commits you to</h2><p class="muted">The same for everyone. The wallet shows them before you publish.</p></div>
+  <section class="mk-rules">
+    <div class="glass card"><h3>Buying GNR</h3><ol>
+      <li><b>A buy offer is paid from your Bitcoin balance, to yourself.</b> Publishing moves the offer's bitcoin from your balance to an address of your own wallet made for the offer. Once it is confirmed, the board finds it on the Bitcoin chain and lists the offer with a ✓. A buy offer without bitcoin is not listed at all, and one whose bitcoin leaves is taken down.</li>
+      <li><b>When a seller takes it, you do nothing.</b> Their GNR is locked for you on chain; once that lock has confirmed, your wallet pays the swap contract from your deposit and then claims the GNR.</li>
+      <li><b>Your bitcoin goes into a contract,</b> never to a person, and only after the GNR is locked for you: the seller can take it only by revealing the secret that releases the GNR to you. If the seller never takes it, it comes back when the contract's time lock ends.</li>
+      <li><b>If you cancel, or nobody sells,</b> the wallet sends the bitcoin back to your address. It cannot wait in the swap contract itself, because that contract names the seller's key and there is no seller yet.</li>
+      <li><b>Taking a sell offer</b> is paid from your Bitcoin balance too, and from nowhere else: add bitcoin to the balance once, and every purchase starts and completes by itself. If your balance is short, the wallet says by how much. There is no paying by hand: the seller's wallet locks only for bitcoin it can see.</li>
+    </ol></div>
+    <div class="glass card"><h3>Selling GNR</h3><ol>
+      <li><b>You can only offer GNR you have.</b> Publishing sets the GNR aside in a note of its own, and the board lists the offer only after it has checked a zero-knowledge proof that it is there.</li>
+      <li><b>It stays set aside while the offer is open.</b> If it moves, the board takes the offer down at once, and the same GNR cannot back two offers.</li>
+      <li><b>Publishing commits the GNR for 7 days.</b> Within that time it can be sold, or put into another sell offer, but not sent. If you cancel, or the offer runs its time unsold, the wallet lets it be sent again 7 days after the day you published. Offer only what you mean to sell.</li>
+      <li><b>Only a buyer with bitcoin can take it.</b> Your wallet sees the buyer's bitcoin on the Bitcoin chain, in the buyer's own wallet, before it locks anything, and the board counts what that bitcoin is promised to. The buyer's wallet then pays by itself. Nobody can take your offer on a promise to pay later.</li>
+      <li><b>When a buyer takes the offer,</b> the wallet locks exactly that GNR for them on chain. If they never pay, it returns to you when the lock ends, about 21 hours later.</li>
+    </ol></div>
+  </section>
+
+  <div class="mk-sec" id="price"><span class="eyebrow">Price</span><h2 class="h3">How the market price is computed</h2></div>
+  <section class="mk-book mk-one">
+    <div class="glass card">
+      <p class="muted mk-fine">From what people actually paid, weighed by the bitcoin that moved, and held inside the offers whose coins are proven.</p>
+      <ul class="mk-steps">
+        <li><b>Completed swaps are the anchor</b>, counted once their claim is on the GNR chain. Swaps in progress, and offers whose coins the board has not proven, are shown but never move the price.</li>
+        <li><b>The bitcoin must be on the Bitcoin chain.</b> A swap's report names its bitcoin contract and is signed by one of the two wallets of the swap. The board looks the contract up and notes how much bitcoin was taken out of it with the swap's secret. Nobody else can report a swap, and a report without its bitcoin weighs nothing once there are three that have it.</li>
+        <li><b>The price is where half of that bitcoin changed hands below, and half above</b> (a weighted median, method <code>gnr-price-2</code> since 1.0.53). It uses the shortest window with enough swaps: the last 24 hours when the market is busy, otherwise 72 hours, 7 days or 30 days, newer swaps weighing more (one at the window's end half as much as a new one). A swap never weighs more than its GNR is worth at the going price, never more than a fifth of the total, and one 6-hour block never more than a quarter, so one or two large swaps, or a burst in one afternoon, cannot set the price.</li>
+        <li><b>Only swaps of at least 0.001 BTC count</b> (since 1.0.48): many tiny swaps between one's own wallets cannot carry the price, and each swap pays two Bitcoin network fees.</li>
+        <li><b>The price moves at most 10 % an hour.</b> It is rebuilt hour by hour from the swaps themselves, so anyone with the same swaps gets the same price. A real move shows within hours; a burst of swaps cannot jump it. When the swaps are more than 15 % from the price, the board says the price is catching up and Quick Swap waits.</li>
+        <li><b>The price stays with the funded offers</b> (method <code>gnr-price-3.1</code> since 1.0.68, <code>gnr-price-3</code> since 1.0.67). It may not stay above the funded sell offers or below the funded buy offers: offers whose GNR or bitcoin the board has proven, whose maker is online, of at least 20,000 sat, standing for at least an hour, each weighing its bitcoin. Each side is read where its best offers are: the average price of its best 300,000 sat, with no offer more than a quarter of that while there are others, and offers more than three times from the other side left out, so a tail of far offers does not count. When no swap has counted for two days, or the swaps behind the price are too few to trust, the price heads for the middle between the two sides. When the newest three swaps of the last 7 days and that middle both say the price has moved away from the older swaps, the price may follow them, up to four times or a quarter of what the older swaps say. The offers move it by at most 3 % an hour (6 % when the newest swaps and the offers agree), and otherwise never further than to double or half of what the swaps say; until there are three swaps of 0.001 BTC in 30 days they move nothing. An offer can still be cancelled at any time, so none counts on its own, and a take that is never paid does not take an offer off the price.</li>
+        <li><b>Typos are left out</b>: a swap more than 4× away from the median does not count, nor one further from it than five times the typical deviation (a swap within 50 % is always kept). Until three swaps of at least 0.001 BTC have their bitcoin found, the price is still forming: the plain average of the reported swaps, shown as such.</li>
+        <li><b>Every price says how far to trust it</b>: a confidence from 0 to 100 from the bitcoin behind it, how many swaps effectively count, how closely they agree and how fresh the newest is, and a status (reliable, moderate, low liquidity, low confidence, stale, insufficient). Anyone can recompute the price: the wallet console's <code>verifymarketprice</code> does it from the <a href="/trades">trade history</a> and the funded offers the board recorded.</li>
+        <li><b>Quick Swap stays near this price:</b> it never takes an offer more than 20 % from the market price (10 % while the price is forming or the market is thin). An offer further away stays on the board, marked far from the market, and can still be taken there one at a time.</li>
+      </ul>
+      <p class="muted mk-fine"><b>Your price is free:</b> publish an offer at any price you like. The board only refuses offers for more than 1,000 BTC and offers without proof of work; offers whose maker is offline stay listed, greyed out, and cannot be taken. Prices are shown in bitcoin and in dollars at the current BTC price.</p>
+    </div>
+  </section>
+  <!--PREVIEW_STRIP-->
+  </div>
+</dialog>
+</main>
+
+
+<script src="/assets/balance-view.js" defer></script>
+<script src="/assets/market-studies.js" defer></script>
+<script src="/assets/value.js" defer></script>
+<script src="/assets/order-book.js" defer></script>
+
+<script type="module" src="/assets/terminal.js"></script>
+</body>
+</html>

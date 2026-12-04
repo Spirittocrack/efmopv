@@ -1,0 +1,244 @@
+{
+  "purpose": "Prepared Google Play graphics; no store submission or approval claimed.",
+  "screenshotProvenance": "Unchanged Android screenshots of an isolated empty mainnet wallet using the release UI in a separate preview package. No fake funds, recovery words, or receive addresses.",
+  "sourceBrand": {
+    "path": "design/assets/genoryn-mark-dark.svg",
+    "sha256": "8c667e5de017d399cc7eecbb75ecc011f6bd22155fa256124cc6559c40b15089"
+  },
+  "sourceFont": {
+    "path": "design/assets/fonts/space-grotesk-600.woff2",
+    "sha256": "685bbbf69fa616df1ef81847c85fc76be097ddfb3468ff2257be54511ab3130f"
+  },
+  "files": [
+    {
+      "file": "icon-512.png",
+      "width": 512,
+      "height": 512,
+      "bitDepth": 8,
+      "colorType": 6,
+      "sha256": "e3118e07040663154782dd9f2d7af72ffdfb8188e391bd75a7be778df1ade69c",
+      "opaque": true,
+      "fullSquare": true
+    },
+    {
+      "file": "feature-1024x500.png",
+      "width": 1024,
+      "height": 500,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "752ba05238938a02b754956f97dad08a2ca48646017b53837c0c27d0e228a5ae",
+      "sourceScreenshot": "android-en-dark-home.png",
+      "sourceScreenshotSha256": "55be0c99eb0812d2f248ddea427584a72469d2c7e523c2c3baa56a0c73780073"
+    },
+    {
+      "file": "en/phone-1-home.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "55be0c99eb0812d2f248ddea427584a72469d2c7e523c2c3baa56a0c73780073",
+      "sourceScreenshot": "android-en-dark-home.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "en/phone-2-history.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "32828b13b2030195d827ae64ce67b6dcf8a827183d7c3b16c164339a73f7a29d",
+      "sourceScreenshot": "android-en-dark-history.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "de/phone-1-home.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "155cb3b8a23e7e7f8b5b5274bf346be57a818093847646c70123826050154ff1",
+      "sourceScreenshot": "android-de-dark-home.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "de/phone-2-history.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "f2a074b6e8d0b371de7dc83b4c826abbbd37037d70d2f7ca4edbdd58d6db0795",
+      "sourceScreenshot": "android-de-dark-history.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "fr/phone-1-home.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "dd23e7b9f222687dd6d687eecffe52b25a859f3ee249aee4d323cb2c7a73eeb2",
+      "sourceScreenshot": "android-fr-dark-home.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "fr/phone-2-history.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "036038e7e59bb28dfea675bf3ee41f0c179097d0194955519131ac4e1504980e",
+      "sourceScreenshot": "android-fr-dark-history.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "es/phone-1-home.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "a7712fd10428c05fd75a18d1ec5dd2c61acd8bf2b5e49742c08ba2f790409a9c",
+      "sourceScreenshot": "android-es-dark-home.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "es/phone-2-history.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "83d045c828f2ef012517aa051380c894c309df791637db2956c08f9d5c225499",
+      "sourceScreenshot": "android-es-dark-history.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "pt/phone-1-home.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "d300d150a9fd8c876791c898d6a9f0b804b7c8a2cc807958906bff077943a613",
+      "sourceScreenshot": "android-pt-dark-home.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "pt/phone-2-history.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "054390c43905ef41453c3e66794bf199fc68ae923de88bd1493b15d27b4d61e6",
+      "sourceScreenshot": "android-pt-dark-history.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "ru/phone-1-home.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "109a863685f844c9752b5bf4c1e70bb7af5879f7c9953aff33ada3e4508b2fde",
+      "sourceScreenshot": "android-ru-dark-home.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "ru/phone-2-history.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "a188d0ed954b1bdce3873b9b23ffad84335017f71f07fa3b499ef361256ea361",
+      "sourceScreenshot": "android-ru-dark-history.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "tr/phone-1-home.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "25f9d4f31452df1fc26c3d1378c39c5387072a9af45a2d8792f55d6467143c62",
+      "sourceScreenshot": "android-tr-dark-home.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "tr/phone-2-history.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "dfeda5d2344cefd861544d27831157f0c9e4907632e6ba013070684f1820336b",
+      "sourceScreenshot": "android-tr-dark-history.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "zh-cn/phone-1-home.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "02a69a99c01710d427a35baeef6cd43dbc04f9e660a83825211f768a341167f4",
+      "sourceScreenshot": "android-zh-cn-dark-home.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "zh-cn/phone-2-history.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "390e8363cf0dc9a3264d17fbd8b96ea78e87b2fbf9fab2c7c49824307751897e",
+      "sourceScreenshot": "android-zh-cn-dark-history.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "ja/phone-1-home.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "ff93c203bf0f3053aa3bdaae6ef3d365ab5283bf67e9863325fd3c76b8d5b85f",
+      "sourceScreenshot": "android-ja-dark-home.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "ja/phone-2-history.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "41455763a0d3a9facf83af64fc217db676df982eeb382d4c9f566ccee83f00f8",
+      "sourceScreenshot": "android-ja-dark-history.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "ko/phone-1-home.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "7d3d3fc508372f92c018d86468101604e23b1692543904c0f4c51eec56f3ab79",
+      "sourceScreenshot": "android-ko-dark-home.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "ko/phone-2-history.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "2bcb7632913a8321c65bb56b229f25447f11ab650e55047d26b080d942510327",
+      "sourceScreenshot": "android-ko-dark-history.png",
+      "unchangedCopy": true
+    },
+    {
+      "file": "en/phone-3-home-light.png",
+      "width": 1080,
+      "height": 2400,
+      "bitDepth": 8,
+      "colorType": 2,
+      "sha256": "28ca3e061ca892baea3095a4be9ca9ef149473d0c453f79e72119117f53c0054",
+      "sourceScreenshot": "android-en-light-home.png",
+      "unchangedCopy": true
+    }
+  ]
+}

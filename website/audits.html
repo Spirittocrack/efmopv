@@ -1,0 +1,247 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security Audits of Genoryn Krypton: What Was Checked, and What Was Fixed</title>
+<meta name="description" content="Each report describes the checks, fixes and remaining risks for the wallets, network and web services.">
+<!--SEO:audits-->
+<link rel="icon" href="/assets/genoryn-mark-dark.svg" type="image/svg+xml">
+<!--FX_HEAD-->
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/fx.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body data-page="audits">
+<!--NAV-->
+<main id="top" class="wrap pg">
+  <header class="pg-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/help">Help</a> <span aria-hidden="true">/</span> <span>Security audits</span></nav>
+    <span class="eyebrow">Security audits</span>
+    <h1 class="h2 glow">Security reviews</h1>
+    <p class="lead">Each report describes the checks, fixes and remaining risks for the wallets, network and web services.</p>
+  </header>
+
+  <section class="pg-sec" id="latest">
+    <div class="glass au-hero" id="exchange-86">
+      <div class="au-hero-main">
+        <time class="au-date" datetime="2026-12-18" translate="no">2026-12-18</time>
+        <h2>Exchange in one window</h2>
+        <p>Quick Swap shows offers. Open wallet lets you continue on Windows.</p>
+        <div class="row-btns"><a class="btn btn-primary" href="/assets/exchange-review.html#release-1-0-86" hreflang="en">Read the report</a><a class="btn" href="/updates#v1-0-86">Updates</a></div>
+      </div>
+      <div class="au-hero-side"><span class="eyebrow">Internal review</span><b translate="no">1.0.86</b></div>
+    </div>
+    <div class="glass au-hero" id="desktop-unlock">
+      <div class="au-hero-main">
+        <time class="au-date" datetime="2026-12-18" translate="no">2026-12-18</time>
+        <h2>Desktop wallet unlock fix</h2>
+        <p>The desktop wallet now shows the unlock screen when version 1.0.84 would leave a blank window below the toolbar.</p>
+        <p>The password hint overwrote the mining controls and interrupted startup. The fix updates only the hint. Wallet storage and consensus rules are unchanged.</p>
+        <div class="row-btns"><a class="btn btn-primary" href="/download">Get the latest version</a><a class="btn" href="/updates#v1-0-85">Updates</a><a class="btn" href="/assets/exchange-review.html#release-1-0-85" hreflang="en">Read the report</a></div>
+      </div>
+      <div class="au-hero-side"><span class="eyebrow">Internal review</span><b translate="no">1.0.85</b></div>
+    </div>
+    <div class="glass au-hero" id="price-review">
+      <div class="au-hero-main">
+        <time class="au-date" datetime="2026-12-18" translate="no">2026-12-18</time>
+        <h2 lang="en" translate="no">GNR/BTC price limits</h2>
+        <p lang="en" translate="no">How the wallet handles a fraction of a satoshi and why two experimental markets remain excluded.</p>
+        <div class="row-btns"><a class="btn btn-primary" href="/assets/exchange-price-review.html" hreflang="en">Read the report</a></div>
+      </div>
+      <div class="au-hero-side"><span class="eyebrow">Internal review</span><b lang="en" translate="no">1.0.84 · Withdrawn</b></div>
+    </div>
+    <div class="glass au-hero reveal" id="resilience">
+      <div class="au-hero-main">
+        <time class="au-date" datetime="2026-12-18" translate="no">2026-12-18</time>
+        <h2>Network recovery during outages</h2>
+        <p>We tested how nodes reconnect without websites or active seeds, and where first contact still matters. Includes a review of group privacy.</p>
+        <div class="row-btns"><a class="btn btn-primary" href="/assets/peer-recovery-review.html">Read the report</a></div>
+      </div>
+      <div class="au-hero-side"><span class="eyebrow">Internal review</span><b translate="no">P2P · Devnet</b></div>
+    </div>
+    <div class="glass au-hero reveal" id="exchange">
+      <div class="au-hero-main">
+        <time class="au-date" datetime="2026-12-18" translate="no">2026-12-18</time>
+        <h2>Trading and wallet safety</h2>
+        <p>The exchange is live. This review separates the public terminal from pending wallet features and explains the tests still required for automatic sales.</p>
+        <div class="row-btns"><a class="btn btn-primary" href="/assets/exchange-review.html">Read the report</a></div>
+      </div>
+      <div class="au-hero-side"><span class="eyebrow">Internal review</span><b translate="no">GNR / BTC</b></div>
+    </div>
+    <div class="glass au-hero reveal" id="ecosystem">
+      <div class="au-hero-main">
+        <time class="au-date" datetime="2026-12-18" translate="no">2026-12-18</time>
+        <h2>Wallets, messaging and network security</h2>
+        <p>We checked Quick Swap reservations, private messages, Android unlock and the second seed. Both nodes agreed at block 63,831. The report lists remaining risks.</p>
+        <div class="row-btns"><a class="btn btn-primary" href="/assets/review-1.0.83.html">Read the report</a></div>
+      </div>
+      <div class="au-hero-side"><span class="eyebrow">Internal review</span><b translate="no">1.0.83 · RC</b></div>
+    </div>
+    <div class="glass au-hero reveal" id="protocol-evolution">
+      <div class="au-hero-main">
+        <time class="au-date" datetime="2026-12-17" translate="no">2026-12-17</time>
+        <h2>Modular cryptography and wallet compatibility</h2>
+        <p>The internal review compared 61,851 historical states and 256 Devnet cases. A deliberately incompatible change showed exactly where the old and new rules diverged.</p>
+        <div class="row-btns">
+          <a class="btn btn-primary" href="/protocol-evolution#review">Read the report</a>
+          <a class="btn" href="/protocol-evolution#future">What this makes possible</a>
+        </div>
+      </div>
+      <div class="au-hero-side">
+        <span class="eyebrow">Internal review</span>
+        <p class="muted">This work is on a development branch. Mainnet rules and published downloads are unchanged. No activation height has been set.</p>
+        <p class="muted">This internal review used AI assistance. It does not provide independent certification.</p>
+      </div>
+    </div>
+  </section>
+  <section class="pg-sec" id="review-1-0-82">
+    <div class="glass au-hero reveal">
+      <div class="au-hero-main">
+        <span class="au-date" translate="no">2026-12-17 · 1.0.82</span>
+        <h2>Cryptographic Agility &amp; Future Protocol Upgradability — Security Review</h2>
+        <p>The internal review covers historical verification, wallet recovery and simulated rule changes on Devnet.</p>
+        <div class="row-btns">
+          <a class="btn btn-primary" href="/cryptographic-agility#review">Read the report</a>
+          <a class="btn" href="https://github.com/genoryn/genoryn/blob/v1.0.82/docs/audit/2026-12-17-cryptographic-agility.md" hreflang="en" rel="noopener" translate="no">GitHub · EN</a>
+        </div>
+      </div>
+      <div class="au-hero-side">
+        <span class="eyebrow">Version 1.0.82</span>
+        <p class="muted">This review uses AI assistance. Independent cryptographic review is still needed.</p>
+      </div>
+    </div>
+  </section>
+  <section class="pg-sec" id="review-79">
+    <div class="glass au-hero reveal">
+      <div class="au-hero-main">
+        <span class="au-date" translate="no">2026-12-16</span>
+        <h2>Internal system review</h2>
+        <p>The audit of 1.0.78 identified two dependency advisories. New builds of 1.0.79 fix one issue. We continue to track the other.</p>
+        <div class="row-btns"><a class="btn btn-primary" href="/review-2026-12-16" hreflang="en">Read the report</a><a class="btn" href="https://rustsec.org/advisories/RUSTSEC-2026-0620.html" rel="noopener" translate="no">RustSec · 0620</a></div>
+      </div>
+      <div class="au-hero-side">
+        <div class="au-big"><b>1</b><span>Tracked advisory</span></div>
+        <p class="muted">No changes to consensus or mining rules.</p>
+      </div>
+    </div>
+  </section>
+  <section class="pg-sec" id="review-78">
+    <div class="glass au-hero reveal">
+      <div class="au-hero-main">
+        <span class="au-date" translate="no">2026-12-15 · 1.0.78</span>
+        <h2>Internal release review</h2>
+        <p>We reviewed Android payments, wallet recovery in the extension, the desktop wallet, Talks, the website and the exchange toolkit. The report covers fixes, network tests and remaining limits.</p>
+        <div class="row-btns"><a class="btn btn-primary" href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-15-release-review-1.0.78.md" rel="noopener">Read the report</a><a class="btn" href="https://github.com/genoryn/genoryn/actions" rel="noopener">GitHub Actions</a></div>
+      </div>
+      <div class="au-hero-side">
+        <div class="au-big"><b>3</b><span>Desktop · Android · Browser</span></div>
+        <p class="muted">No changes to consensus or mining rules.</p>
+      </div>
+    </div>
+  </section>
+  <section class="pg-sec" id="review-77">
+    <div class="glass au-hero reveal">
+      <div class="au-hero-main">
+        <span class="au-date" translate="no">2026-12-15 · 1.0.77</span>
+        <h2>Internal release review</h2>
+        <p>We checked payment proofs, order totals, trade history, Talks and release packaging. The report lists tests, corrections and limits. This review was conducted by the project.</p>
+        <div class="row-btns"><a class="btn btn-primary" href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-15-release-review-1.0.77.md" rel="noopener">Read the report</a><a class="btn" href="https://github.com/genoryn/genoryn/actions" rel="noopener">GitHub Actions</a></div>
+      </div>
+      <div class="au-hero-side">
+        <div class="au-big"><b>3</b><span>Desktop · Android · Browser</span></div>
+        <p class="muted">No changes to consensus or mining rules.</p>
+      </div>
+    </div>
+  </section>
+  <section class="pg-sec" id="review-69">
+    <div class="glass au-hero reveal">
+      <div class="au-hero-main">
+        <span class="au-date">12 December 2026 · <span translate="no">1.0.69</span></span>
+        <h2>Everything new in 1.0.69, reviewed before release</h2>
+        <p>Separate reviewers, each in one area in depth and from the attacker's side: the desktop wallet with one-click Tor, the new browser extension (its wallet engine and its pages), the node's extension access, the miner's new kernels with the website, and the Exchange SDK. Every finding has a test that shows the attack failing.</p>
+        <ul class="au-verdict">
+          <li><svg class="ni" aria-hidden="true"><use href="#n-check"/></svg>No consensus rule changed: one network</li>
+          <li><svg class="ni" aria-hidden="true"><use href="#n-check"/></svg>The extension keeps its wallets encrypted as the desktop wallet does</li>
+          <li><svg class="ni" aria-hidden="true"><use href="#n-check"/></svg>A payment is undone only when the network refuses it</li>
+          <li><svg class="ni" aria-hidden="true"><use href="#n-check"/></svg>The Exchange SDK changes nothing in the chain or its privacy</li>
+        </ul>
+        <div class="row-btns"><a class="btn btn-primary" href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-12-security-review-1.0.69.md" rel="noopener"><svg class="ni" aria-hidden="true"><use href="#n-docs"/></svg>Read the full report</a><a class="btn" href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-12-exchange-sdk-review.md" rel="noopener"><svg class="ni" aria-hidden="true"><use href="#n-docs"/></svg>Exchange SDK review</a><a class="btn" href="/download"><svg class="ni" aria-hidden="true"><use href="#n-download"/></svg>Get 1.0.69</a></div>
+      </div>
+      <div class="au-hero-side">
+        <div class="au-big"><b>53</b><span>findings handled in 1.0.69</span></div>
+        <div class="au-sev">
+          <span class="au-pill crit">Critical <b>0</b></span>
+          <span class="au-pill high">High <b>1</b></span>
+          <span class="au-pill med">Medium <b>9</b></span>
+          <span class="au-pill low">Low <b>29</b></span>
+        </div>
+        <p class="muted">All are fixed, fourteen of them informational; one fix leaves a rare case: a miner started at the very moment a private mode is turned on can start once against a remote node before it is stopped. The Exchange SDK had 20 more findings, none high, all fixed; it stays a beta until an independent review.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pg-sec" id="checked">
+    <span class="eyebrow">What was checked</span>
+    <h2>Five areas, each read line by line</h2>
+    <div class="pg-grid">
+      <div class="glass pg-card"><span class="pg-ic"><svg aria-hidden="true"><use href="#n-wallet"/></svg></span><h3>The desktop wallet</h3><p>Payments interrupted by closing the wallet, one-click Tor and the two private modes, what still goes around Tor, sounds, the Talks switches and the News page.</p></div>
+      <div class="glass pg-card"><span class="pg-ic"><svg aria-hidden="true"><use href="#n-check"/></svg></span><h3>The browser extension</h3><p>How it stores wallets, wipes memory and checks the chain, payments and swaps that run at the same time, its pages and permissions, and how a local node lets extensions in.</p></div>
+      <div class="glass pg-card"><span class="pg-ic"><svg aria-hidden="true"><use href="#n-node"/></svg></span><h3>The miner, the website and the Exchange SDK</h3><p>The new kernel for GTX 10 cards against the old one, the transaction and proof lookup on genoryn.io, and the SDK's deposits, withdrawals, proofs and failures.</p></div>
+    </div>
+  </section>
+
+  <section class="pg-sec" id="fixed">
+    <span class="eyebrow">What was fixed</span>
+    <h2>The serious findings, and what changed</h2>
+    <p>The full report on GitHub has every finding. In short:</p>
+    <div class="table-wrap"><table class="data au-table">
+      <thead><tr><th>Area</th><th>Severity</th><th>What was wrong</th><th>What 1.0.69 does</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Area">Extension</td><td data-label="Severity"><span class="au-pill high">High</span></td><td data-label="What was wrong">When every node refused a payment, the extension put the whole wallet back as it was, and with it other changes made at the same moment (never released).</td><td data-label="What 1.0.69 does">Only the refused transaction is undone; everything that changes a wallet runs one at a time.</td></tr>
+        <tr><td data-label="Area">Wallet</td><td data-label="Severity"><span class="au-pill med">Medium</span></td><td data-label="What was wrong">Any program on the Tor ports was taken for Tor.</td><td data-label="What 1.0.69 does">The wallet starts its own Tor first and trusts another only if it is this user's Tor and Tor confirms it.</td></tr>
+        <tr><td data-label="Area">Wallet</td><td data-label="Severity"><span class="au-pill med">Medium</span></td><td data-label="What was wrong">A payment whose answer was lost was undone, so sending again could pay twice; one made privately could be sent again without Tor.</td><td data-label="What 1.0.69 does">A payment is undone only when the nodes refuse it, and sent again only in the same or a more private mode.</td></tr>
+        <tr><td data-label="Area">Extension</td><td data-label="Severity"><span class="au-pill med">Medium</span></td><td data-label="What was wrong">Two payments at once could both go through; saving several wallets could store an older copy.</td><td data-label="What 1.0.69 does">A second payment waits for the first; saves run one at a time with the newest state.</td></tr>
+        <tr><td data-label="Area">Extension</td><td data-label="Severity"><span class="au-pill med">Medium</span></td><td data-label="What was wrong">A contact named like someone's address could change who was paid; an offer that changed while you looked was taken on its new terms.</td><td data-label="What 1.0.69 does">Such names are refused and the confirm screen names the contact; a changed offer is refused.</td></tr>
+        <tr><td data-label="Area">Node</td><td data-label="Severity"><span class="au-pill med">Medium</span></td><td data-label="What was wrong">Any extension could use a local node, without a rate limit.</td><td data-label="What 1.0.69 does">Each extension has its own budget; the owner can name the extensions it accepts or refuse them all.</td></tr>
+        <tr><td data-label="Area">Website</td><td data-label="Severity"><span class="au-pill med">Medium</span></td><td data-label="What was wrong">Proof checkers showed a proof's amount as GNR without reading its coin.</td><td data-label="What 1.0.69 does">Every checker shows the coin.</td></tr>
+        <tr><td data-label="Area">All areas</td><td data-label="Severity"><span class="au-pill low">Low</span></td><td data-label="What was wrong">29 smaller issues: secrets left in memory, counters lost on restart, oversized answers and backups, fees and amounts that could move after you confirmed, passwords for contacts and trades, builds, and privacy settings that failed open.</td><td data-label="What 1.0.69 does">All fixed, one with a rare case left; each one is in the full report.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="muted">Findings that are still being worked on are not described until they are fixed, so that nobody can use them first. The findings of the 1.0.68 review are in <a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-11-security-review-1.0.68.md" rel="noopener">its report</a>.</p>
+  </section>
+
+  <section class="pg-sec" id="history">
+    <span class="eyebrow">Every review</span>
+    <h2>The record</h2>
+    <ol class="au-tl">
+      <li class="glass"><span class="au-date">12 December 2026 · <span translate="no">1.0.70</span></span><h3>The fixes of 1.0.70, reviewed before release</h3><p>The return of bitcoin from ended buy offers, Quick Swap's list of offers, the Tor fix and the browser extension's startup, in three rounds. 16 findings handled in 1.0.70, one of them high, none critical.</p><a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-12-security-review-1.0.70.md" rel="noopener">Full report ↗</a></li>
+      <li class="glass"><span class="au-date">12 December 2026 · <span translate="no">1.0.69</span></span><h3>Everything new in 1.0.69, reviewed before release</h3><p>The browser extension, one-click Tor, payments interrupted by closing the wallet, the node's extension access, the faster CUDA kernels and the Exchange SDK. 53 findings handled in 1.0.69, one of them high, none critical; 20 more in the Exchange SDK.</p><a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-12-security-review-1.0.69.md" rel="noopener">Full report ↗</a></li>
+      <li class="glass"><span class="au-date">11 December 2026 · <span translate="no">1.0.68</span> · <span translate="no">Talks 1.2.4</span></span><h3>Everything new in 1.0.68, reviewed before release</h3><p>Refunds and their proofs, the market price from the offers nearest the market, contacts, the Privacy and Developer Centers, proof cards in Talks. 24 findings handled in 1.0.68, two of them high, none critical.</p><a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-11-security-review-1.0.68.md" rel="noopener">Full report ↗</a></li>
+      <li class="glass"><span class="au-date">10 December 2026 · <span translate="no">1.0.67</span></span><h3>Everything new in 1.0.67, reviewed before release</h3><p>Vaults, the market price from the funded offers, the miner on every card at once, the wallet's new pages, updates. 66 findings handled in 1.0.67, two of them high, none critical.</p><a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-10-security-review-1.0.67.md" rel="noopener">Full report ↗</a></li>
+      <li class="glass"><span class="au-date">1 December 2026 · <span translate="no">1.0.65</span></span><h3>Everything new in 1.0.65, reviewed before release</h3><p>One connection out to each address, router port mapping, the reachability check and every wallet's own node. 27 findings handled in 1.0.65, two of them high, none critical.</p><a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-01-security-review-1.0.65.md" rel="noopener">Full report ↗</a></li>
+      <li class="glass"><span class="au-date">1 December 2026 · <span translate="no">1.0.63</span> · <span translate="no">Talks 1.2</span></span><h3>Everything new in 1.0.63, reviewed before release</h3><p>The network map, offer codes, Genoryn Talks in the wallet and the link filter. 26 findings fixed in 1.0.63 and Talks 1.2, none critical or high.</p><a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-12-01-system-audit-1.0.63.md" rel="noopener">Full report ↗</a></li>
+      <li class="glass"><span class="au-date">26 November 2026 · <span translate="no">1.0.52 → 1.0.53</span></span><h3>The whole system, reviewed again</h3><p>Swaps, node and network, desktop wallet, cryptography and the light client. 27 findings fixed in 1.0.53.</p><a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-11-26-system-audit-1.0.53.md" rel="noopener">Full report ↗</a></li>
+      <li class="glass"><span class="au-date">26 November 2026 · <span translate="no">1.0.51 → 1.0.52</span></span><h3>Full audit of the whole system</h3><p>Wallet, swaps, Bitcoin signing, node and updates, consensus, website and forum. 30 findings fixed in 1.0.52.</p><a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-11-26-full-audit.md" rel="noopener">Full report ↗</a></li>
+      <li class="glass"><span class="au-date">November 2026 · <span translate="no">1.0.33</span></span><h3>Private report by an independent researcher</h3><p>Light-client chain selection, swap board authorization and smaller hardening items, reported privately and fixed in 1.0.33.</p><a href="https://github.com/genoryn/genoryn#security-and-audits" rel="noopener">Summary ↗</a></li>
+      <li class="glass"><span class="au-date">5 November 2026 · <span translate="no">1.0.6 → 1.0.7</span></span><h3>Internal audit</h3><p>Node and peer-to-peer layer, consensus and rewards, the wallets and light client, the website and server. Every fixable finding was fixed in 1.0.7.</p><a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-11-05-security-audit.md" rel="noopener">Full report ↗</a></li>
+      <li class="glass"><span class="au-date">November 2026 · <span translate="no">1.0.2</span></span><h3>First security review</h3><p>The first review after launch, whose fixes every later review confirmed are still in place.</p><a href="https://github.com/genoryn/genoryn/blob/main/docs/audit/2026-11-security-review.md" rel="noopener">Full report ↗</a></li>
+    </ol>
+    <p>These are internal reviews, assisted by AI, and not a substitute for an audit by a specialised firm. Independent reviews are welcome, and every one will be published here.</p>
+  </section>
+
+  <section class="pg-sec" id="report">
+    <div class="glass pg-cta">
+      <div><h2>Found something?</h2><p>Report vulnerabilities privately, never in public: you get an answer, a fix, and credit if you want it. Please never test against other people's coins or nodes.</p></div>
+      <div class="row-btns"><a class="btn btn-primary" href="https://github.com/genoryn/genoryn/blob/main/SECURITY.md" rel="noopener">How to report</a><a class="btn" href="/bug-reports">Bug reports</a></div>
+    </div>
+  </section>
+  <!--PREVIEW_STRIP-->
+  <div class="pg-next"><a class="glass" href="/faq"><em>Previous</em><b>FAQ</b></a><a class="glass" href="/help"><em>Next</em><b>Get help</b></a></div>
+</main>
+<!--FOOTER-->
+<script src="/assets/fx.js" data-base="/assets/" defer></script>
+<script src="/site.js" defer></script>
+</body>
+</html>

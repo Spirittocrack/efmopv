@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genoryn Krypton Network Map: the Network, Live in 3D</title>
+<meta name="description" content="The Genoryn Krypton network as a live 3D graph: the latest block, the miners of the last hour, the addresses each block paid, and the nodes connected right now. Updated every minute.">
+<!--SEO:netmap-->
+<link rel="icon" href="/assets/genoryn-mark-dark.svg" type="image/svg+xml">
+<!--FX_HEAD-->
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/fx.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body data-page="netmap">
+<!--NAV-->
+<main id="top" class="wrap pg nm-page">
+  <header class="pg-head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/explorer">Explorer</a> <span aria-hidden="true">/</span> <span>Network map</span></nav>
+    <span class="eyebrow">Network overview</span>
+    <h1 class="h2 glow">The network, live in 3D.</h1>
+    <p class="lead">The latest block in the middle, the miners of the last hour around it, the addresses it paid further out, and the nodes connected to genoryn.io beside it. Drag to turn it, scroll to zoom, point at anything to read it.</p>
+    <div class="network-tools">
+      <a href="https://genoryn.live/#world"><svg class="ni" aria-hidden="true"><use href="#n-globe"/></svg>Genoryn Live<span aria-hidden="true">↗</span></a>
+      <a href="/explorer"><svg class="ni" aria-hidden="true"><use href="#n-explorer"/></svg>Explorer</a>
+      <a href="/mining"><svg class="ni" aria-hidden="true"><use href="#n-mining"/></svg>Mining</a>
+    </div>
+  </header>
+
+  <section class="nm-stage">
+      <div class="nm-kpis">
+        <div><em>Latest block</em><b id="nmTip">—</b><small id="nmTipT"></small></div>
+        <div><em>Powering the network</em><b id="nmComp">—</b><small>strong miners, estimated from the hashrate</small></div>
+        <div><em>Miners, last hour</em><b id="nmMiners">—</b><small id="nmMinersT"></small></div>
+        <div><em>Paid by the latest block</em><b id="nmPaid">—</b><small id="nmPaidT"></small></div>
+        <div><em>Network hashrate</em><b id="nmRate">—</b><small>&nbsp;</small></div>
+      </div>
+    <div class="glass nm-view" id="networkViewport">
+      <div class="nm-map" id="nmView"></div>
+      <a class="nm-chip" id="nmChip" href="#nh" data-s="wait"><i aria-hidden="true"></i><span id="nmChipT">Network health</span></a>
+      <div class="nm-ctl" role="group" aria-label="Map view">
+        <button type="button" id="nmExpand" aria-label="Full screen" title="Full screen" aria-pressed="false">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </button>
+        <button type="button" data-z="in" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg></button>
+        <button type="button" data-z="out" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10"/></svg></button>
+        <button type="button" data-z="reset" aria-label="Back to the first view" title="Back to the first view"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8a4.5 4.5 0 1 0 1.4-3.3M3.5 2.5v2.6h2.6"/></svg></button>
+      </div>
+      <p class="nm-hint">Drag to turn · pinch or scroll to zoom</p>
+    </div>
+    <aside class="glass nm-side">
+      <div class="nm-live"><span class="dot live ok"></span><span id="nmUpd">loading…</span></div>
+      <p class="nm-delay">Updated every minute · shows the network about 1 minute late</p>
+      <h3>Most active miners</h3>
+      <ol class="nm-top" id="nmTop"></ol>
+      <h3>Latest blocks</h3>
+      <ul class="nm-blocks" id="nmBlocks"></ul>
+      <div class="nm-legend">
+        <span><i></i>Latest block, genoryn.io</span>
+        <span><i class="l2"></i>Miner</span>
+        <span><i class="l3"></i>Node</span>
+        <span><i class="l4"></i>Older node, paid address</span>
+        <span><i class="l5"></i>Signal along a line</span>
+      </div>
+    </aside>
+  </section>
+
+  <section class="glass nh" id="nh" data-latest="<!--VERSION-->" aria-labelledby="nh-h">
+    <div class="nh-head">
+      <div class="nh-title">
+        <span class="eyebrow">Network health</span>
+        <h2 id="nh-h">How the network is doing</h2>
+        <p>From the same snapshot as the map, once a minute: what the nodes connected to genoryn.io say about themselves, and what the latest blocks show. Point at or tap a line to find those nodes on the map.</p>
+      </div>
+      <div class="nh-state" id="nhBox" data-s="wait">
+        <span class="nh-orb" aria-hidden="true"><i></i></span>
+        <div class="nh-said" role="status"><b id="nhState">Checking…</b><span id="nhWhy">Reading the latest snapshot.</span></div>
+      </div>
+    </div>
+    <ul class="nh-checks" id="nhChecks" aria-label="Checks"></ul>
+    <div class="nh-grid">
+      <article class="nh-tile">
+        <h3><svg class="nh-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5 8 2l5.5 2.5v7L8 14l-5.5-2.5zM2.5 4.5 8 7l5.5-2.5M8 7v7"/></svg>Software versions</h3>
+        <div class="nh-big"><b id="nhVer">—</b><em id="nhVerT">run the latest version</em></div>
+        <div class="nh-bar" id="nhVerBar" aria-hidden="true"></div>
+        <div class="nh-rows" id="nhVerRows"></div>
+        <p class="nh-note">Shares of the nodes connected to genoryn.io, by the version each says it runs. A node on an older version should update: each version brings fixes.</p>
+      </article>
+      <article class="nh-tile">
+        <h3><svg class="nh-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 13h12M4 13V8M8 13V4M12 13V6"/></svg>Agreement on the latest block</h3>
+        <div class="nh-big"><b id="nhTip">—</b><em>were at the tip of the chain when they connected</em></div>
+        <div class="nh-bar" id="nhTipBar" aria-hidden="true"></div>
+        <div class="nh-rows" id="nhTipRows"></div>
+        <p class="nh-note">A node says how far its chain goes once, when it connects; it counts as at the tip if that matched the chain at the time. One that was behind is usually new and still downloading the chain, and catches up by itself.</p>
+      </article>
+      <article class="nh-tile">
+        <h3><svg class="nh-ic" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8.5" r="5.5"/><path d="M8 5.5v3l2 1.5M6.5 1.5h3"/></svg>Block time</h3>
+        <div class="nh-big"><b id="nhBt">—</b><em id="nhBtT">on average over the latest blocks</em></div>
+        <div class="nh-chart" id="nhBtChart"></div>
+        <div class="nh-rows" id="nhBtRows"></div>
+        <p class="nh-note">One block a minute is expected on average. Single gaps vary widely by chance: a few seconds and several minutes are both normal.</p>
+      </article>
+      <article class="nh-tile">
+        <h3><svg class="nh-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg>Mining power</h3>
+        <div class="nh-two">
+          <div><em>Network hashrate</em><b id="nhRate">—</b></div>
+          <div><em>Strong miners</em><b id="nhComp">—</b></div>
+        </div>
+        <div class="nh-chart" id="nhRateChart"></div>
+        <p class="nh-note">The number of strong miners is an estimate from the hashrate, explained below, and follows the network every 10 seconds.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="glass card nm-about">
+    <h2>What you are looking at</h2>
+    <p>Every point is public already: blocks, the miners who sent shares for them and the addresses they paid are on the chain, and the explorer shows them. Miners and addresses are named by the first digits of their owner, as in the explorer. Nodes are shown without their address: each has a name that changes whenever genoryn.io restarts, so the map says how many there are and which version they run, never where they are.</p>
+    <p>The number of strong miners is an estimate. Nobody can count the machines that mine, so the network's hashrate is divided by 5 MH/s, counted as one strong miner: about what one computer does on average when four mine on their processor (about 1.4 MH/s each) for every one with a mid-range graphics card (about 18.5 MH/s). It is never fewer than the addresses that mined in the last hour.</p>
+    <p>The map comes from one snapshot a minute, the same for every visitor, so it never slows the network or the site down, however many people watch. In the wallet the same map marks your own wallet and node in bright green.</p>
+  </section>
+</main>
+<!--FOOTER-->
+<script src="/assets/fx.js" data-base="/assets/" defer></script>
+<script src="/assets/charts.js" defer></script>
+<script src="/assets/netmap3d.js" defer></script>
+<script src="/site.js" defer></script>
+<script src="/network-map.js" defer></script>
+</body>
+</html>

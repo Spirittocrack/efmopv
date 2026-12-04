@@ -1,0 +1,7 @@
+{
+ "ad39e69e82": "A transaction ID lets someone look up the block and fee in the explorer. The amount and addresses stay private there. If the recipient only needs to check inclusion in a block, start with the ID.",
+ "d029f87e3d": "Example",
+ "f293f00917": "Ask the recipient to verify the complete gnrpay1… text in their wallet. The result shows the block, confirmations and whether that wallet received the payment. A valid proof for a different recipient would explain why this wallet shows no deposit.",
+ "21523d93c8": "What if the proof says pending?",
+ "6245764d7b": "The transfer has yet to enter a block. Check its status again before considering another payment."
+}
